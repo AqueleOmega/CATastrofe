@@ -8,6 +8,11 @@ public class nivel : MonoBehaviour
         {
             Variaveis.xp -= Variaveis.levelup_xp;
             Variaveis.level++;
+
+            LevelUP_Manager gerenciador = Object.FindFirstObjectByType<LevelUP_Manager>();
+            gerenciador.AbrirMenu();
+            
+            
             GanharVida.Life_Change(1);
             Variaveis.dano_player +=  1;
             Variaveis.cooldown_bala = Variaveis.cooldown_bala / 1.05f;

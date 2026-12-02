@@ -6,7 +6,7 @@ public class Bau_Mestre : MonoBehaviour
 {
     public GameObject painel_bau;
     public GameObject Roleta;
-    bool Roletainicia = false;
+
     public void AbrirBau()
     {
         Time.timeScale = 0;
@@ -37,7 +37,6 @@ public class Bau_Mestre : MonoBehaviour
     public void roleta()
     {
         Roleta.SetActive(true);
-        Roletainicia = true;
         Time.timeScale = 0f;
     }
 

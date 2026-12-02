@@ -5,7 +5,6 @@ public class Movimentação : MonoBehaviour
 {
     Vector2 input;
     public Rigidbody2D rb;
-    float velocidade = Variaveis.velocidade_player;
 
     private Animator animator;
     private SpriteRenderer spriteRenderer;
@@ -23,7 +22,7 @@ public class Movimentação : MonoBehaviour
 
     void Update()
     {
-        rb.linearVelocity = input * velocidade;
+        rb.linearVelocity = input * Variaveis.velocidade_player;
         bool estaAndando = input.sqrMagnitude > 0.01f;
         animator.SetBool("isRunning", estaAndando);
         if (input.x < -0.01f)

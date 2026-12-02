@@ -5,6 +5,8 @@ using UnityEngine.UI;
 public class Bau_Mestre : MonoBehaviour
 {
     public GameObject painel_bau;
+    public GameObject Roleta;
+    bool Roletainicia = false;
     public void AbrirBau()
     {
         Time.timeScale = 0;
@@ -17,8 +19,30 @@ public class Bau_Mestre : MonoBehaviour
         Time.timeScale = 1;
     }
 
+    public void FecharBauRoleta()
+    {
+        painel_bau.SetActive(false);
+    }
+
     public void Cura()
     {
         GanharVida.Life_Change(4);
+    }
+
+    public void Velocidade()
+    {
+        Variaveis.velocidade_player += 0.5f;
+    }
+
+    public void roleta()
+    {
+        Roleta.SetActive(true);
+        Roletainicia = true;
+        Time.timeScale = 0f;
+    }
+
+    public void Morrer()
+    {
+        Variaveis.vida = -2;
     }
 }

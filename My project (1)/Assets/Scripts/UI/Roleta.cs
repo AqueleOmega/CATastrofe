@@ -4,7 +4,7 @@ using System.Collections;
 public class Roleta : MonoBehaviour
 {
     public float RotatatePower = 1200f;
-    public float StopPower = 400f;
+    public float StopPower = 600f;
     public GameObject painelRoleta;
 
     private float velocidadeAtual = 0f;
@@ -79,39 +79,51 @@ public class Roleta : MonoBehaviour
         {
             case 100:
                 Variaveis.cooldown_bala += 0.5f;
-                Debug.Log("menos speed bala");
+                Debug.Log("mais cooldown bala 100");
+                Debug.Log(Variaveis.cooldown_bala);
                 break;
             case 200:
                 Variaveis.vida += 5;
-                Debug.Log("Cura");
+                Debug.Log("mais vida 200");
+                Debug.Log(Variaveis.vida);
                 break;
             case 300:
                 Variaveis.dano_inimigo1 += 2;
                 Variaveis.dano_inimigo2 += 2;
                 Variaveis.dano_inimigo3 += 2;
-                Debug.Log("Dano inimigos");
+                Debug.Log("mais dano inimigo 300");
+                Debug.Log(Variaveis.dano_inimigo1);
+                Debug.Log(Variaveis.dano_inimigo2);
+                Debug.Log(Variaveis.dano_inimigo3);
                 break;
             case 400:
                 Variaveis.vida_max_inimigo1 += 2;
                 Variaveis.vida_max_inimigo2 += 2;
                 Variaveis.vida_max_inimigo3 += 2;
-                Debug.Log("Vida inimigo");
+                Debug.Log("mais vida inimigo 400");
+                Debug.Log(Variaveis.vida_max_inimigo1);
+                Debug.Log(Variaveis.vida_max_inimigo2);
+                Debug.Log(Variaveis.vida_max_inimigo3);
                 break;
             case 500:
                 Variaveis.vida -= 5;
-                Debug.Log("dano tomado");
+                Debug.Log("tomou dano 500");
+                Debug.Log(Variaveis.vida);
                 break;
             case 600:
                 Variaveis.dano_player += 5;
-                Debug.Log("Dano aumentado");
+                Debug.Log("dano mais 5 600");
+                Debug.Log(Variaveis.dano_player);
                 break;
             case 700:
-                Variaveis.velocidade_player -= 2;
-                Debug.Log("velocidade menos");
+                Variaveis.velocidade_player += 0.5f;
+                Debug.Log("velocidade mais 2 700");
+                Debug.Log(Variaveis.velocidade_player);
                 break;
             case 800:
-                Variaveis.velocidade_player += 5;
-                Debug.Log("velocidade aumentada");
+                Variaveis.velocidade_player -= 2;
+                Debug.Log("velocidade menos 2 800");
+                Debug.Log(Variaveis.velocidade_player);
                 break;
         }
     }

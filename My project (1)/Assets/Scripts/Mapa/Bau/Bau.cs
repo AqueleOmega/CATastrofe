@@ -3,9 +3,9 @@ using System.Collections;
 
 public class Bau : MonoBehaviour
 {
-    float distancia = 20;
+    float distancia = 30;
     public GameObject bau;
-    float segundos = 40;
+    float segundos = 10;
     Transform player_transform;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created

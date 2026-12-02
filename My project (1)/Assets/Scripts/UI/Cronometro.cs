@@ -6,10 +6,9 @@ public class Cronometro : MonoBehaviour
 {
     public Text cronometro;
     public GameObject Roleta;
-    bool First = false;
+    bool First = false; 
     bool Roletainicia = false;
-
-
+    
     // Update is called once per frame
     void Update()
     {

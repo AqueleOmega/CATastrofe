@@ -12,7 +12,7 @@ public class nivel : MonoBehaviour
             Variaveis.dano_player +=  1;
             Variaveis.cooldown_bala = Variaveis.cooldown_bala / 1.05f;
             Variaveis.tamanho_coletor_xp *= 1.02f;
-            Variaveis.levelup_xp *= 1.1f;
+            Variaveis.levelup_xp = Mathf.CeilToInt(1.1f * Variaveis.levelup_xp);
             tamanho_circulo.Mudar_Alcance_XP(Variaveis.tamanho_coletor_xp);
             
 

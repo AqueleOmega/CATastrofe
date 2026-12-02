@@ -7,6 +7,7 @@ public class Cronometro : MonoBehaviour
     public Text cronometro;
     public GameObject Roleta;
     bool First = false; 
+    bool Second = false;
     bool Roletainicia = false;
     
     // Update is called once per frame
@@ -31,11 +32,21 @@ public class Cronometro : MonoBehaviour
             cronometro.text = "Tempo: " + Variaveis.minutos + "m" + tempoarrendodado + "s";
         }
 
-        if (Variaveis.segundos > 50 && First == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) % 20 == 0 && First == false)
         {
-            Variaveis.cooldowninimigos = 0.5f;
+            Variaveis.cooldowninimigos = 0.7f;
+            Variaveis.inimigos_maximos = 50;
             First = true;
         }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) % 60 == 0 && Second == false)
+        {
+            Variaveis.cooldowninimigos = 1f;
+            Variaveis.inimigos_maximos = 10;
+            Second = true;
+        }
+
+
         // Ativa a roleta a cada x minutos
         if (Variaveis.minutos > 0 && Variaveis.minutos % 1 == 0 && !Roletainicia)
         {

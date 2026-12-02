@@ -38,13 +38,13 @@ public static class Variaveis
     public static float dano_inimigo2 = 10;
     public static float xp_inimigo2 = 5;
     public static float vida_max_inimigo2 = 33;
-    public static float velocidade_inimigo2 = 5;
+    public static float velocidade_inimigo2 = 4;
 
     //variaveis inimigo3
     public static float dano_inimigo3 = 17;
     public static float xp_inimigo3 = 5;
     public static float vida_max_inimigo3 = 71;
-    public static float velocidade_inimigo3 = 5;
+    public static float velocidade_inimigo3 = 4.5f;
 
     //variaveis XP
     public static float orbe_1 = 3;

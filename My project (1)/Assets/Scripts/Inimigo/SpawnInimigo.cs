@@ -8,8 +8,6 @@ public class Spawn : MonoBehaviour
     public GameObject inimigo03;
 
     Transform player_transform;
-
-    float cooldown = Variaveis.cooldowninimigos;
     float distancia = Variaveis.distancia_inimigos;
     float quantia_maxima = Variaveis.inimigos_maximos;
 
@@ -17,7 +15,7 @@ public class Spawn : MonoBehaviour
     void Start()
     {
         player_transform = GameObject.FindGameObjectWithTag("Player").transform;
-        StartCoroutine(spawn(cooldown));
+        StartCoroutine(spawn());
     }
 
     // Update is called once per frame
@@ -26,11 +24,11 @@ public class Spawn : MonoBehaviour
         
     }
 
-    IEnumerator spawn(float cooldown)
+    IEnumerator spawn()
     {
         while (true)
         {
-            yield return new WaitForSeconds(cooldown);
+            yield return new WaitForSeconds(Variaveis.cooldowninimigos);
 
             float randomX = Random.Range(-100, 100);
             float randomY = Random.Range(-100, 100);
@@ -46,7 +44,7 @@ public class Spawn : MonoBehaviour
             Vector2 dist_true = new Vector2(player_transform.position.x, player_transform.position.y) + dist_norm;
 
 
-            if (Variaveis.inimigos_atuais < quantia_maxima) //se tem espaço pro inimigo spawnar
+            if (Variaveis.inimigos_atuais < Variaveis.inimigos_maximos) //se tem espaï¿½o pro inimigo spawnar
             {
                 if (Variaveis.minutos < 1)
                 {

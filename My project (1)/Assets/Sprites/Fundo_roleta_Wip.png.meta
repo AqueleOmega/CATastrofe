@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 70eb2b48db2dc35409424764b66cd91f
+guid: aa17065f1abda59458744d01c795944b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7916449060423911913
-    second: cat nip cura (wip)_0
+      213: -6656925128224808996
+    second: Fundo_roleta_Wip_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: cat nip cura (wip)_0
+      name: Fundo_roleta_Wip_0
       rect:
         serializedVersion: 2
-        x: 12
-        y: 8
-        width: 41
-        height: 53
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71635fec58f132290800000000000000
-      internalID: -7916449060423911913
+      spriteID: cdfd9c3add9dd93a0800000000000000
+      internalID: -6656925128224808996
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      cat nip cura (wip)_0: -7916449060423911913
+      Fundo_roleta_Wip_0: -6656925128224808996
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

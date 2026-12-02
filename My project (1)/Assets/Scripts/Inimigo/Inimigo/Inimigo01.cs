@@ -11,21 +11,36 @@ public class Inimigo01 : MonoBehaviour
     public GameObject prefab_xp;
     public GameObject prefab_cura;
     Transform player_transform;
+    private Animator animator;
+    private bool morreu = false;
 
     void Start()
     {
         VidaAtual = VidaMaxima;
         player_transform = GameObject.FindGameObjectWithTag("Player").transform;
+        animator = GetComponent<Animator>();
     }
 
     void Morte()
-    { 
+    {
+        if (morreu) return;
+        morreu = true;
+
+        if (animator != null)
+        {
+            animator.SetTrigger("morrer");
+        }
+
+        rb.linearVelocity = Vector2.zero;
+        Collider2D col = GetComponent<Collider2D>();
+        if (col != null) col.enabled = false;
+
         int spawnCura = Random.Range(1,101);
         if (spawnCura < 4)
         {
             Instantiate(prefab_cura,transform.position,Quaternion.identity);
         }
-        Destroy(gameObject);
+        Destroy(gameObject, 0.7f);
         Instantiate(prefab_xp, transform.position, Quaternion.identity);
         Variaveis.inimigos_atuais -= 1;
     }
@@ -34,6 +49,7 @@ public class Inimigo01 : MonoBehaviour
     {
         if (col.gameObject.CompareTag("Bala"))
         {
+            if (morreu) return;
             Destroy(col.gameObject);
             float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
             VidaAtual -= dano;
@@ -47,6 +63,7 @@ public class Inimigo01 : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (morreu) return;
         Vector2 vector_dist = player_transform.position - transform.position;
         Vector2 dist_norm = vector_dist.normalized;
         rb.linearVelocity = dist_norm * velocidade; //transform.right

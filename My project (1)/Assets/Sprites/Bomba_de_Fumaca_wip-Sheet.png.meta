@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 7fd856ffb223b3841af5810a1231b18e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2558764175768867933
+    second: Bomba_de_Fumaca_wip-Sheet_0
+  - first:
+      213: -7163897496336056996
+    second: Bomba_de_Fumaca_wip-Sheet_1
+  - first:
+      213: 7308952182352253512
+    second: Bomba_de_Fumaca_wip-Sheet_2
+  - first:
+      213: 7032767018328542747
+    second: Bomba_de_Fumaca_wip-Sheet_3
+  - first:
+      213: 8567116984993919269
+    second: Bomba_de_Fumaca_wip-Sheet_4
+  - first:
+      213: -7718343182405824264
+    second: Bomba_de_Fumaca_wip-Sheet_5
+  - first:
+      213: -4408724360258409238
+    second: Bomba_de_Fumaca_wip-Sheet_6
+  - first:
+      213: -2349478031116877457
+    second: Bomba_de_Fumaca_wip-Sheet_7
+  - first:
+      213: -3092369749078383186
+    second: Bomba_de_Fumaca_wip-Sheet_8
+  - first:
+      213: -4298278449583932948
+    second: Bomba_de_Fumaca_wip-Sheet_9
+  - first:
+      213: 4031972184042408778
+    second: Bomba_de_Fumaca_wip-Sheet_10
+  - first:
+      213: 4457911265715783651
+    second: Bomba_de_Fumaca_wip-Sheet_11
+  - first:
+      213: -5278383815557770207
+    second: Bomba_de_Fumaca_wip-Sheet_12
+  - first:
+      213: 8686735956489615038
+    second: Bomba_de_Fumaca_wip-Sheet_13
+  - first:
+      213: 6737705841288081884
+    second: Bomba_de_Fumaca_wip-Sheet_14
+  - first:
+      213: -383493074639025235
+    second: Bomba_de_Fumaca_wip-Sheet_15
+  - first:
+      213: 3745601441503536531
+    second: Bomba_de_Fumaca_wip-Sheet_16
+  - first:
+      213: -4766470876376623979
+    second: Bomba_de_Fumaca_wip-Sheet_17
+  - first:
+      213: -7337458926998776921
+    second: Bomba_de_Fumaca_wip-Sheet_18
+  - first:
+      213: 2915613661936987078
+    second: Bomba_de_Fumaca_wip-Sheet_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 20
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab2d4ff9817d7cd0800000000000000
+      internalID: -2558764175768867933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 18
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d349bde29b49c90800000000000000
+      internalID: -7163897496336056996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 36
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8421c6d094d9e6560800000000000000
+      internalID: 7308952182352253512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 42
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e4e8b8758699160800000000000000
+      internalID: 7032767018328542747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 35
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52137cfd18384e670800000000000000
+      internalID: 8567116984993919269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 36
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f09426e4cfe2e490800000000000000
+      internalID: -7718343182405824264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 36
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecaf228d8011d2c0800000000000000
+      internalID: -4408724360258409238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 29
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61c1b3cd2af46fd0800000000000000
+      internalID: -2349478031116877457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5e408e812b515d0800000000000000
+      internalID: -3092369749078383186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 25
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce935daf5827954c0800000000000000
+      internalID: -4298278449583932948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 24
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b8a1ec65174f730800000000000000
+      internalID: 4031972184042408778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 25
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e783395daeaddd30800000000000000
+      internalID: 4457911265715783651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1241285c2e96fb6b0800000000000000
+      internalID: -5278383815557770207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 27
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb63d20045c7d8870800000000000000
+      internalID: 8686735956489615038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 21
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1fc07c3c3218d50800000000000000
+      internalID: 6737705841288081884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 26
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab8158941f8daaf0800000000000000
+      internalID: -383493074639025235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 25
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395620f7aac0bf330800000000000000
+      internalID: 3745601441503536531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 16
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5949355edf71addb0800000000000000
+      internalID: -4766470876376623979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 17
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3183e3bfb1c2a90800000000000000
+      internalID: -7337458926998776921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bomba_de_Fumaca_wip-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 21
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cba70e8d27567820800000000000000
+      internalID: 2915613661936987078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bomba_de_Fumaca_wip-Sheet_0: -2558764175768867933
+      Bomba_de_Fumaca_wip-Sheet_1: -7163897496336056996
+      Bomba_de_Fumaca_wip-Sheet_10: 4031972184042408778
+      Bomba_de_Fumaca_wip-Sheet_11: 4457911265715783651
+      Bomba_de_Fumaca_wip-Sheet_12: -5278383815557770207
+      Bomba_de_Fumaca_wip-Sheet_13: 8686735956489615038
+      Bomba_de_Fumaca_wip-Sheet_14: 6737705841288081884
+      Bomba_de_Fumaca_wip-Sheet_15: -383493074639025235
+      Bomba_de_Fumaca_wip-Sheet_16: 3745601441503536531
+      Bomba_de_Fumaca_wip-Sheet_17: -4766470876376623979
+      Bomba_de_Fumaca_wip-Sheet_18: -7337458926998776921
+      Bomba_de_Fumaca_wip-Sheet_19: 2915613661936987078
+      Bomba_de_Fumaca_wip-Sheet_2: 7308952182352253512
+      Bomba_de_Fumaca_wip-Sheet_3: 7032767018328542747
+      Bomba_de_Fumaca_wip-Sheet_4: 8567116984993919269
+      Bomba_de_Fumaca_wip-Sheet_5: -7718343182405824264
+      Bomba_de_Fumaca_wip-Sheet_6: -4408724360258409238
+      Bomba_de_Fumaca_wip-Sheet_7: -2349478031116877457
+      Bomba_de_Fumaca_wip-Sheet_8: -3092369749078383186
+      Bomba_de_Fumaca_wip-Sheet_9: -4298278449583932948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -6,6 +6,8 @@ public class ColisãoPlayer : MonoBehaviour
 {
     public Bau_Mestre scriptBau;
 
+    public GameObject prefabLevelUp;
+
     void Update()
     {
         if (Variaveis.vida < 0)
@@ -24,19 +26,20 @@ public class ColisãoPlayer : MonoBehaviour
         if (collision.gameObject.CompareTag("XP"))
         {
             Variaveis.xp += Variaveis.orbe_1;
-            nivel.ChecarNivel();
+            nivel.ChecarNivel(transform.position, prefabLevelUp);
+            Debug.Log("Subiu de nivel2");
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP2"))
         {
             Variaveis.xp += Variaveis.orbe_2;
-            nivel.ChecarNivel();
+            nivel.ChecarNivel(transform.position, prefabLevelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP3"))
         {
             Variaveis.xp += Variaveis.orbe_3;
-            nivel.ChecarNivel();
+            nivel.ChecarNivel(transform.position, prefabLevelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("Cura"))

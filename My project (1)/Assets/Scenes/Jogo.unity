@@ -3609,6 +3609,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   scriptBau: {fileID: 2054035586}
+  prefabLevelUp: {fileID: 5205947676578360829, guid: 0a73b582eabbc9042809df3170fe3237, type: 3}
 --- !u!95 &781239374
 Animator:
   serializedVersion: 7
@@ -4998,7 +4999,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1269890161
 Transform:
   m_ObjectHideFlags: 0

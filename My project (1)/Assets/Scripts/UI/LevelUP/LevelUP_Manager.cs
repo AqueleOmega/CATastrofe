@@ -11,18 +11,18 @@ public class LevelUP_Manager : MonoBehaviour
 {
     public List<ArmasScriptableObjects> ItensDisponiveis = new List<ArmasScriptableObjects>(); //Linha mais complicada do codigo
     //resumidamente, existe um tipo de classe chamado Scriptable objects,onde vc cria objetos que tem data.
-    //E isso é exatamente oq eu quero, então não tem pq eu ecrever um monte de codigo se eu posso fazer isso em 5 cliques
-    //Então essa linha eu pego a Data dos itens disponiveis(que eu quero pro sorteio) e coloco em uma lista
+    //E isso ï¿½ exatamente oq eu quero, entï¿½o nï¿½o tem pq eu ecrever um monte de codigo se eu posso fazer isso em 5 cliques
+    //Entï¿½o essa linha eu pego a Data dos itens disponiveis(que eu quero pro sorteio) e coloco em uma lista
     public GameObject Janela;
-    [Header("Opção01")]
+    [Header("Opï¿½ï¿½o01")]
     public GameObject Logo01;
     public TextMeshProUGUI Texto01;
 
-    [Header("Opção02")]
+    [Header("Opï¿½ï¿½o02")]
     public GameObject Logo02;
     public TextMeshProUGUI Texto02;
 
-    [Header("Opção03")]
+    [Header("Opï¿½ï¿½o03")]
     public GameObject Logo03;
     public TextMeshProUGUI Texto03;
 
@@ -54,10 +54,10 @@ public class LevelUP_Manager : MonoBehaviour
         Time.timeScale = 0f;
     }
 
-    //isso aqui é só pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
+    //isso aqui ï¿½ sï¿½ pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
      int[] ItemRandom() // Erro
      {
-        int[] numeros = new int[QuantiaEscolhida]; //cria um array com 3(ou+) espaços
+        int[] numeros = new int[QuantiaEscolhida]; //cria um array com 3(ou+) espaï¿½os
 
         for (int i = 0; i < QuantiaEscolhida; i++)
         {
@@ -67,7 +67,7 @@ public class LevelUP_Manager : MonoBehaviour
             {
                 novoNumero = UnityEngine.Random.Range(1, ItensDisponiveis.Count + 1); // Sorteia de 1 a Quantia de itens disponiveis na lista
 
-                //Olho os números que já foram sorteados para ver se o novo já existe
+                //Olho os nï¿½meros que jï¿½ foram sorteados para ver se o novo jï¿½ existe
                 for (int j = 0; j < i; j++)
                 {
                     if (numeros[j] == novoNumero)
@@ -101,15 +101,21 @@ public class LevelUP_Manager : MonoBehaviour
         Logo03.GetComponent<Image>().sprite = Terceiro.imagem;
 
     }
-
-    public void PrimeiraOpção()
+/*
+    public void PrimeiraOpï¿½ï¿½o()
     {
         ArmasScriptableObjects primeiro = ItensDisponiveis[0];
 
         if (primeiro.nome == "Bola De Fogo")
         {
-            scriptFogo.enabled = true;
-            Debug.Log("Bola de Fogo");
+            if (scriptFogo.isEnabled())
+            {
+                //buffa
+            }
+            else
+            {
+                scriptFogo.enabled = true;
+            }
         }
 
         if (primeiro.nome == "Garras")
@@ -125,10 +131,11 @@ public class LevelUP_Manager : MonoBehaviour
 
         Fechar();
     }
-
+*/
     void Fechar()
     {
         Time.timeScale = 1f;
+        Variaveis.levelup_xp = Mathf.CeilToInt(1.1f * Variaveis.levelup_xp);
         Janela.SetActive(false);
     }
 }

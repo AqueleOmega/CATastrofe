@@ -12,15 +12,30 @@ public class Inimigo3 : MonoBehaviour
     public GameObject prefab_cura;
     public GameObject lava_prefab;
     Transform player_transform;
+    private Animator animator;
+    private bool morreu = false;
 
     void Start()
     {
         VidaAtual = VidaMaxima;
         player_transform = GameObject.FindGameObjectWithTag("Player").transform;
+        animator = GetComponent<Animator>();
     }
 
     void Morte()
     {
+        if (morreu) return;
+        morreu = true;
+
+        if (animator != null)
+        {
+            animator.SetTrigger("morrer");
+        }
+
+        rb.linearVelocity = Vector2.zero;
+        Collider2D col = GetComponent<Collider2D>();
+        if (col != null) col.enabled = false;
+
         int spawnCura = Random.Range(1,101);
         if (spawnCura < 9)
         {

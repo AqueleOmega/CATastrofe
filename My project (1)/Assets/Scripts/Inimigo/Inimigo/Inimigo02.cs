@@ -37,6 +37,7 @@ public class Inimigo02 : MonoBehaviour
         if (col != null) col.enabled = false;
 
         int spawnCura = Random.Range(1,101);
+
         if (spawnCura < 7)
         {
             Instantiate(prefab_cura, transform.position,Quaternion.identity);

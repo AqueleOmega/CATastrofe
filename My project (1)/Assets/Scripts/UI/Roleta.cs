@@ -9,9 +9,28 @@ public class Roleta : MonoBehaviour
     public GameObject painelRoleta;
     public GameObject tmesh;
 
+    private TextMeshProUGUI textmesh;
     private float velocidadeAtual = 0f;
     private bool emRotacao = false;
     private float tempoParado = 0f;
+
+    private void Awake()
+    {
+        // Pega o componente de texto de UI (Canvas) uma única vez
+        if (tmesh != null)
+        {
+            textmesh = tmesh.GetComponent<TextMeshProUGUI>();
+            tmesh.SetActive(false);
+        }
+    }
+
+    private void OnEnable()
+    {
+        if (tmesh != null)
+        {
+            tmesh.SetActive(false);
+        }
+    }
 
     private void Update()
     {
@@ -19,7 +38,6 @@ public class Roleta : MonoBehaviour
         {
             transform.Rotate(0f, 0f, velocidadeAtual * Time.unscaledDeltaTime);
             velocidadeAtual -= StopPower * Time.unscaledDeltaTime;
-
             if (velocidadeAtual < 0f)
             {
                 velocidadeAtual = 0f;
@@ -28,7 +46,6 @@ public class Roleta : MonoBehaviour
         else if (emRotacao)
         {
             tempoParado += Time.unscaledDeltaTime;
-
             if (tempoParado >= 0.5f)
             {
                 GetReward();
@@ -43,15 +60,20 @@ public class Roleta : MonoBehaviour
     {
         if (!emRotacao)
         {
-            // Aumentamos a variação aleatória
+            if (tmesh != null) tmesh.SetActive(false);
             velocidadeAtual = RotatatePower + Random.Range(0f, 1500f);
             emRotacao = true;
         }
     }
-
     private IEnumerator FecharRoleta()
     {
-        yield return new WaitForSecondsRealtime(1.5f);
+        // Espera 2 segundos para o jogador ler o que ganhou
+        yield return new WaitForSecondsRealtime(2f);
+
+        if (tmesh != null)
+        {
+            tmesh.SetActive(false);
+        }
         Time.timeScale = 1f;
         if (painelRoleta != null)
         {
@@ -61,10 +83,8 @@ public class Roleta : MonoBehaviour
 
     public void GetReward()
     {
-        // Usa localEulerAngles e garante um valor limpo entre 0 e 360
         float rot = transform.localEulerAngles.z % 360f;
         if (rot < 0f) rot += 360f;
-
         if (rot > 22f && rot <= 67f) { Win(200); }
         else if (rot > 67f && rot <= 112f) { Win(300); }
         else if (rot > 112f && rot <= 157f) { Win(400); }
@@ -77,72 +97,55 @@ public class Roleta : MonoBehaviour
 
     public void Win(int Score)
     {
-        TextMeshPro textmesh = tmesh.GetComponent<TextMeshPro>();
+        if (tmesh != null)
+        {
+            tmesh.SetActive(true);
+        }
+
         switch (Score)
         {
             case 100:
                 Variaveis.cooldown_bala += 0.5f;
-                Debug.Log("mais cooldown bala 100");
-                Debug.Log(Variaveis.cooldown_bala);
-                textmesh.SetText(100.ToString());
-
+                if (textmesh != null) textmesh.text = "Azar! Cooldown da bala aumentou";
                 break;
+
             case 200:
                 Variaveis.vida += 5;
-                Debug.Log("mais vida 200");
-                Debug.Log(Variaveis.vida);
-                textmesh.SetText(200.ToString());
-
+                if (textmesh != null) textmesh.text = "Sorte! Você ganhou Vida!";
                 break;
+
             case 300:
                 Variaveis.dano_inimigo1 += 2;
                 Variaveis.dano_inimigo2 += 2;
                 Variaveis.dano_inimigo3 += 2;
-                Debug.Log("mais dano inimigo 300");
-                Debug.Log(Variaveis.dano_inimigo1);
-                Debug.Log(Variaveis.dano_inimigo2);
-                Debug.Log(Variaveis.dano_inimigo3);
-                textmesh.SetText(300.ToString());
-
+                if (textmesh != null) textmesh.text = "Cuidado! Inimigos ganharam Dano!";
                 break;
+
             case 400:
                 Variaveis.vida_max_inimigo1 += 2;
                 Variaveis.vida_max_inimigo2 += 2;
                 Variaveis.vida_max_inimigo3 += 2;
-                Debug.Log("mais vida inimigo 400");
-                Debug.Log(Variaveis.vida_max_inimigo1);
-                Debug.Log(Variaveis.vida_max_inimigo2);
-                Debug.Log(Variaveis.vida_max_inimigo3);
-                textmesh.SetText(400.ToString());
-
+                if (textmesh != null) textmesh.text = "Inimigos ficaram mais resistentes!";
                 break;
+
             case 500:
                 Variaveis.vida -= 5;
-                Debug.Log("tomou dano 500");
-                Debug.Log(Variaveis.vida);
-                textmesh.SetText(500.ToString());
-
+                if (textmesh != null) textmesh.text = "Armadilha! Você perdeu Vida!";
                 break;
+
             case 600:
                 Variaveis.dano_player += 5;
-                Debug.Log("dano mais 5 600");
-                Debug.Log(Variaveis.dano_player);
-                textmesh.SetText(600.ToString());
-
+                if (textmesh != null) textmesh.text = "Poder! Seu dano aumentou!";
                 break;
+
             case 700:
                 Variaveis.velocidade_player += 0.5f;
-                Debug.Log("velocidade mais 2 700");
-                Debug.Log(Variaveis.velocidade_player);
-                textmesh.SetText(700.ToString());
-
+                if (textmesh != null) textmesh.text = "Agilidade! Sua velocidade aumentou!";
                 break;
-            case 800:
-                Variaveis.velocidade_player -= 2;
-                Debug.Log("velocidade menos 2 800");
-                Debug.Log(Variaveis.velocidade_player);
-                textmesh.SetText(800.ToString());
 
+            case 800:
+                Variaveis.velocidade_player -= 0.2f;
+                if (textmesh != null) textmesh.text = "Lentidão! Sua velocidade diminuiu!";
                 break;
         }
     }

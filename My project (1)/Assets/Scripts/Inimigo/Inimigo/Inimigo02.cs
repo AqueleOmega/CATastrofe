@@ -41,7 +41,7 @@ public class Inimigo02 : MonoBehaviour
         {
             Instantiate(prefab_cura, transform.position,Quaternion.identity);
         }
-        Destroy(gameObject);
+        Destroy(gameObject, 0.7f);
         Instantiate(prefab_xp, transform.position, Quaternion.identity);
         Variaveis.inimigos_atuais -= 1;
     }
@@ -50,6 +50,7 @@ public class Inimigo02 : MonoBehaviour
     {
         if (col.gameObject.CompareTag("Bala"))
         {
+            if (morreu) return;
             Destroy(col.gameObject);
             float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
             VidaAtual -= dano;

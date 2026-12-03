@@ -22,11 +22,11 @@ public static class Variaveis
     public static float BolaFogo_Velocidade = 6;
     public static float BolaFogo_Cooldown = 4;
     public static int BolaFogo_DanoTiro = 10;
-    public static int BolaFogo_DanoLava = 6;
+    public static int BolaFogo_DanoLava = 38; //divide por 100 quando é aplicado (ex: 38 vira 0.38 por tick)
     public static float BolaFogo_LavaTempo = 3;
 
     //variaveis UI
-    public static float segundos = 0;
+    public static float segundos = 1;
     public static int minutos = 0;
     public static float acel_tempo = 1;
 

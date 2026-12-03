@@ -41,7 +41,7 @@ public class Inimigo3 : MonoBehaviour
         {
             Instantiate(prefab_cura,transform.position,Quaternion.identity);
         }
-        Destroy(gameObject);
+        Destroy(gameObject, 0.7f);
         Instantiate(prefab_xp, transform.position, Quaternion.identity);
         Variaveis.inimigos_atuais -= 1;
     }

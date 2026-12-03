@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nome: Garras
   resumo: Garras
-  imagem: {fileID: 0}
+  imagem: {fileID: -634395814291989059, guid: 527c498b114c6794ebf568563f73d17e, type: 3}
   NomeDoMetodo: Garras

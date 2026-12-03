@@ -1,9 +1,11 @@
 using NUnit.Framework;
 using NUnit.Framework.Interfaces;
+using System;
 using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class LevelUP_Manager : MonoBehaviour
 {
@@ -11,12 +13,25 @@ public class LevelUP_Manager : MonoBehaviour
     //resumidamente, existe um tipo de classe chamado Scriptable objects,onde vc cria objetos que tem data.
     //E isso é exatamente oq eu quero, então não tem pq eu ecrever um monte de codigo se eu posso fazer isso em 5 cliques
     //Então essa linha eu pego a Data dos itens disponiveis(que eu quero pro sorteio) e coloco em uma lista
-
     public GameObject Janela;
-    public GameObject Logo;
-    public GameObject Player;
-    public TextMeshProUGUI Texto;
+    [Header("Opção01")]
+    public GameObject Logo01;
+    public TextMeshProUGUI Texto01;
+
+    [Header("Opção02")]
+    public GameObject Logo02;
+    public TextMeshProUGUI Texto02;
+
+    [Header("Opção03")]
+    public GameObject Logo03;
+    public TextMeshProUGUI Texto03;
+
+    [Header("Scripts ")]
+    public BolaFogo_Gatilho scriptFogo;
+
+
     int QuantiaEscolhida = 3;
+    public GameObject Player;
 
 
     void Start()
@@ -28,57 +43,92 @@ public class LevelUP_Manager : MonoBehaviour
     public void AbrirMenu()
     {
         int[] numerossorteados = ItemRandom();
+        
+        foreach (int nunmero in numerossorteados) 
+        {
+            Debug.Log(nunmero);
+        }
+        
         Setup(numerossorteados);
         Janela.SetActive(true);
+        Time.timeScale = 0f;
     }
 
     //isso aqui é só pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
-     int[] ItemRandom()
+     int[] ItemRandom() // Erro
      {
         int[] numeros = new int[QuantiaEscolhida]; //cria um array com 3(ou+) espaços
 
         for (int i = 0; i < QuantiaEscolhida; i++)
         {
+            bool jaExiste = false;
             int novoNumero;
-            bool jaExiste;
-
-            novoNumero = Random.Range(1, ItensDisponiveis.Count + 1); // Sorteia de 1 a Quantia de itens disponiveis na lista
-            jaExiste = false;
-            
-            //Olho os números que já foram sorteados para ver se o novo já existe
-            for (int j = 0; j < i; j++)
+            while (jaExiste == false)
             {
-                if (numeros[j] == novoNumero)
+                novoNumero = UnityEngine.Random.Range(1, ItensDisponiveis.Count + 1); // Sorteia de 1 a Quantia de itens disponiveis na lista
+
+                //Olho os números que já foram sorteados para ver se o novo já existe
+                for (int j = 0; j < i; j++)
                 {
-                        jaExiste = true;
+                    if (numeros[j] == novoNumero)
+                    {
                         break;
+                    }
+                }
+
+                if (jaExiste == false)
+                {
+                    numeros[i] = novoNumero;
+                    jaExiste = true;
                 }
             }
-
-            if (jaExiste == false)
-            {
-                numeros[i] = novoNumero;
-            }
-
-        }
+        }  
         return numeros;
      }
 
-     void Setup(int[] numeros)
-     {
-        ArmasScriptableObjects primeiro = ItensDisponiveis[0];
-        Texto.text = primeiro.nome;
+    void Setup(int[] numeros)
+    {
+        ArmasScriptableObjects primeiro = ItensDisponiveis[numeros[0] - 1];
+        Texto01.text = primeiro.nome;
+        Logo01.GetComponent<Image>().sprite = primeiro.imagem;
 
-     }
+        ArmasScriptableObjects Segundo = ItensDisponiveis[numeros[1] - 1];
+        Texto02.text = Segundo.nome;
+        Logo02.GetComponent<Image>().sprite = Segundo.imagem;
+
+        ArmasScriptableObjects Terceiro = ItensDisponiveis[numeros[2] - 1];
+        Texto03.text = Terceiro.nome;
+        Logo03.GetComponent<Image>().sprite = Terceiro.imagem;
+
+    }
 
     public void PrimeiraOpção()
     {
-        Debug.Log("aqui11");
-        // Procura o componente no Player pelo nome da classe (ex: "FireballAbility")
-        var component = Player.GetComponent(ItensDisponiveis[0].NomeDoMetodo) as MonoBehaviour;
-        Debug.Log("aqui111");
-        component.enabled = true; //essa linha ta quebrando o codigo <------
-        Debug.Log("aqui1");
+        ArmasScriptableObjects primeiro = ItensDisponiveis[0];
+
+        if (primeiro.nome == "Bola De Fogo")
+        {
+            scriptFogo.enabled = true;
+            Debug.Log("Bola de Fogo");
+        }
+
+        if (primeiro.nome == "Garras")
+        {
+            Debug.Log("67");
+            Debug.Log("Garras");
+        }
+
+        if(primeiro.nome == "Magia")
+        {
+            Debug.Log("69");
+        }
+
+        Fechar();
+    }
+
+    void Fechar()
+    {
+        Time.timeScale = 1f;
         Janela.SetActive(false);
     }
 }

@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nome: Bola De Fogo
   resumo: uma bola de fogo
-  imagem: {fileID: 0}
+  imagem: {fileID: 2862741789267568049, guid: 835e51a5a5a0fb94f89c81134a9c330a, type: 3}
   NomeDoMetodo: Bola Fogo_Gatilho

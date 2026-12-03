@@ -25,7 +25,7 @@ public class Voltar : MonoBehaviour
         Variaveis.vida = 10;
         Variaveis.vida_max = 10;
         Variaveis.velocidade_player = 5;
-        Variaveis.tempo_popup_dano_na_tela = 0.5f;
+        Variaveis.tempo_popup_dano_na_tela = 0.8f;
 
         //bala inicial
         Variaveis.velocidade_bala = 6;

@@ -2,17 +2,20 @@ using UnityEngine;
 
 public class nivel : MonoBehaviour
 {
-    public static void ChecarNivel(Vector3 Position, GameObject prefab)
+    public static void ChecarNivel(Vector3 Position, GameObject prefab, GameObject LevelUpWindow)
     {
         while (Variaveis.xp >= Variaveis.levelup_xp)
         {
             Variaveis.xp -= Variaveis.levelup_xp;
             Variaveis.level++;
 
-            //LevelUP_Manager gerenciador = Object.FindFirstObjectByType<LevelUP_Manager>();
-            //gerenciador.AbrirMenu();
-
             Dano_PopUp.CreateLevel(Position, prefab);
+
+            LevelUP_Manager gerenciador = LevelUpWindow.GetComponent<LevelUP_Manager>();
+            gerenciador.AbrirMenu();
+
+            /*
+             
             GanharVida.Life_Change(1);
             Variaveis.dano_player +=  1;
 
@@ -24,8 +27,8 @@ public class nivel : MonoBehaviour
 
             Variaveis.levelup_xp = Mathf.CeilToInt(1.1f * Variaveis.levelup_xp);
 
-            tamanho_circulo.Mudar_Alcance_XP(Variaveis.tamanho_coletor_xp);
-            
+            tamanho_circulo.Mudar_Alcance_XP(Variaveis.tamanho_coletor_xp); */
+
 
         }
     }

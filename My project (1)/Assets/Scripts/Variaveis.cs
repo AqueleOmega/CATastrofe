@@ -11,7 +11,7 @@ public static class Variaveis
     public static float vida = 10;
     public static float vida_max = 10;
     public static float velocidade_player = 5;
-    public static float tempo_popup_dano_na_tela = 0.5f;
+    public static float tempo_popup_dano_na_tela = 0.8f;
 
     //bala inicial
     public static float velocidade_bala = 6;

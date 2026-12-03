@@ -7,6 +7,7 @@ public class Inimigo02 : MonoBehaviour
     float xp = Variaveis.xp_inimigo2;
     float velocidade = Variaveis.velocidade_inimigo2;
     public Rigidbody2D rb;
+    public GameObject lava_prefab;
     public GameObject prefab_dano;
     public GameObject prefab_xp;
     public GameObject prefab_cura;
@@ -38,6 +39,33 @@ public class Inimigo02 : MonoBehaviour
             float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
             VidaAtual -= dano;
             Dano_PopUp.Create(transform.position, dano, prefab_dano);
+            if (VidaAtual <= 0)
+            {
+                Morte();
+            }
+        }
+
+        if (col.gameObject.CompareTag("BolaDeFogo"))
+        {
+            Destroy(col.gameObject);
+            float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
+            VidaAtual -= dano;
+            Dano_PopUp.Create(transform.position, dano, prefab_dano);
+            BolaFogo_Instanciada.LavaSpawn(transform, lava_prefab);
+            if (VidaAtual <= 0)
+            {
+                Morte();
+            }
+        }
+    }
+
+    private void OnTriggerStay2D(Collider2D col)
+    {
+        if (col.gameObject.CompareTag("Lava"))
+        {
+            float dano = Mathf.RoundToInt(Random.Range(Variaveis.BolaFogo_DanoLava / 1.20f, Variaveis.BolaFogo_DanoLava * 1.20f));
+            VidaAtual -= dano / 100;
+            Dano_PopUp.Create(transform.position, dano / 100, prefab_dano);
             if (VidaAtual <= 0)
             {
                 Morte();

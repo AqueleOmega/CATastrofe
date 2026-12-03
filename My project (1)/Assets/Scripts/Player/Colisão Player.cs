@@ -27,7 +27,6 @@ public class ColisãoPlayer : MonoBehaviour
         {
             Variaveis.xp += Variaveis.orbe_1;
             nivel.ChecarNivel(transform.position, prefabLevelUp);
-            Debug.Log("Subiu de nivel2");
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP2"))

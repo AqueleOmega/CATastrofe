@@ -91,7 +91,6 @@ public class Inimigo01 : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (morreu) return;
         Vector2 vector_dist = player_transform.position - transform.position;
         Vector2 dist_norm = vector_dist.normalized;
         rb.linearVelocity = dist_norm * velocidade; //transform.right

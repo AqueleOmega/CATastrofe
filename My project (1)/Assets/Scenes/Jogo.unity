@@ -5461,7 +5461,7 @@ MonoBehaviour:
   RotatatePower: 1500
   StopPower: 400
   painelRoleta: {fileID: 1269890160}
-  tmesh: {fileID: 0}
+  tmesh: {fileID: 1471113343}
 --- !u!50 &1453866365
 Rigidbody2D:
   serializedVersion: 5
@@ -5636,7 +5636,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -8.77, y: 23.59}
+  m_AnchoredPosition: {x: -45.5, y: 34.7}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1471113345
@@ -5661,8 +5661,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 5555
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 211164801f7ac2746b50c33d06a55141, type: 2}
-  m_sharedMaterial: {fileID: -2363922687761611862, guid: 211164801f7ac2746b50c33d06a55141, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5725,7 +5725,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 72.34291, y: 0, z: 0, w: 0}
+  m_margin: {x: 72.34291, y: 0, z: 0, w: -92.385796}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

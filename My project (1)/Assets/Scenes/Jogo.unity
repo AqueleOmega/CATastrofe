@@ -3664,6 +3664,7 @@ GameObject:
   - component: {fileID: 781239375}
   - component: {fileID: 781239374}
   - component: {fileID: 781239376}
+  - component: {fileID: 781239377}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -3905,6 +3906,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 781239366}
   m_CullTransparentMesh: 1
+--- !u!114 &781239377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 781239366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 414ea5f5de113934ea0abee0b48017d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  modelo: {fileID: 0}
 --- !u!1 &805432602
 GameObject:
   m_ObjectHideFlags: 0

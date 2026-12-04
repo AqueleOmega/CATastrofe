@@ -14,6 +14,7 @@ public class LevelUP_Manager : MonoBehaviour
     //E isso � exatamente oq eu quero, ent�o n�o tem pq eu ecrever um monte de codigo se eu posso fazer isso em 5 cliques
     //Ent�o essa linha eu pego a Data dos itens disponiveis(que eu quero pro sorteio) e coloco em uma lista
     public GameObject Janela;
+
     [Header("Opção01")]
     public GameObject Logo01;
     public TextMeshProUGUI Texto01;
@@ -99,17 +100,17 @@ public class LevelUP_Manager : MonoBehaviour
         {
             if (scriptFogo.isActiveAndEnabled)
             {
-                //buffa
+                Debug.Log("AUra");
             }
             else
             {
                 scriptFogo.enabled = true;
+                Debug.Log("Aura");
             }
         }
 
         if (primeiro.nome == "Garras")
         {
-            Debug.Log("67");
             Debug.Log("Garras");
         }
 
@@ -130,11 +131,12 @@ public class LevelUP_Manager : MonoBehaviour
         {
             if (scriptFogo.isActiveAndEnabled)
             {
-                //buffa
+                Debug.Log("AUra");
             }
             else
             {
                 scriptFogo.enabled = true;
+                Debug.Log("Aura");
             }
         }
 
@@ -161,10 +163,12 @@ public class LevelUP_Manager : MonoBehaviour
             if (scriptFogo.isActiveAndEnabled)
             {
                 Debug.Log("Funcionou");
+                Debug.Log("AUra");
             }
             else
             {
                 scriptFogo.enabled = true;
+                Debug.Log("Aura");
             }
         }
 

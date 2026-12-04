@@ -25,6 +25,12 @@ public static class Variaveis
     public static int BolaFogo_DanoLava = 38; //divide por 100 quando é aplicado (ex: 38 vira 0.38 por tick)
     public static float BolaFogo_LavaTempo = 3;
 
+    //Garras
+    public static float Garras_velocidade = 6;
+    public static float Garras_cooldown = 1.6f;
+    public static int Garras_dano= 8;
+    public static float Garras_alcance = 2;
+
     //variaveis UI
     public static float segundos = 1;
     public static int minutos = 0;

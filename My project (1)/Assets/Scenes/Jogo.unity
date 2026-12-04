@@ -3369,7 +3369,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 623890427}
         m_TargetAssemblyTypeName: LevelUP_Manager, Assembly-CSharp
-        m_MethodName: "PrimeiraOp\xE7\xE3o"
+        m_MethodName: "TerceiraOp\xE7\xE3o"
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4828,7 +4828,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 623890427}
         m_TargetAssemblyTypeName: LevelUP_Manager, Assembly-CSharp
-        m_MethodName: "PrimeiraOp\xE7\xE3o"
+        m_MethodName: "SegundaOp\xE7\xE3o"
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -7499,14 +7499,14 @@ MonoBehaviour:
   ItensDisponiveis:
   - {fileID: 11400000, guid: d8117f0b95ec7e24ba6b14e9762e1e29, type: 2}
   - {fileID: 11400000, guid: d47fa3dae893b3e44a81ede1a56078af, type: 2}
-  - {fileID: 0}
+  - {fileID: 11400000, guid: 8cd8e7cef7810024dab69ed906b93935, type: 2}
   Janela: {fileID: 623890425}
-  Logo01: {fileID: 0}
-  Texto01: {fileID: 0}
-  Logo02: {fileID: 0}
-  Texto02: {fileID: 0}
-  Logo03: {fileID: 0}
-  Texto03: {fileID: 0}
+  Logo01: {fileID: 1201374618}
+  Texto01: {fileID: 828353958}
+  Logo02: {fileID: 2102380689}
+  Texto02: {fileID: 2035906528}
+  Logo03: {fileID: 2102380689}
+  Texto03: {fileID: 2035906528}
   scriptFogo: {fileID: 781239375}
   Player: {fileID: 781239366}
 --- !u!1 &2066645672

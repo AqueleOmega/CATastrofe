@@ -14,19 +14,19 @@ public class LevelUP_Manager : MonoBehaviour
     //E isso � exatamente oq eu quero, ent�o n�o tem pq eu ecrever um monte de codigo se eu posso fazer isso em 5 cliques
     //Ent�o essa linha eu pego a Data dos itens disponiveis(que eu quero pro sorteio) e coloco em uma lista
     public GameObject Janela;
-    [Header("Op��o01")]
+    [Header("Opção01")]
     public GameObject Logo01;
     public TextMeshProUGUI Texto01;
 
-    [Header("Op��o02")]
+    [Header("Opcão02")]
     public GameObject Logo02;
     public TextMeshProUGUI Texto02;
 
-    [Header("Op��o03")]
+    [Header("Opcão03")]
     public GameObject Logo03;
     public TextMeshProUGUI Texto03;
 
-    [Header("Scripts ")]
+    [Header("Scripts")]
     public BolaFogo_Gatilho scriptFogo;
 
 
@@ -43,48 +43,39 @@ public class LevelUP_Manager : MonoBehaviour
     public void AbrirMenu()
     {
         int[] numerossorteados = ItemRandom();
-        
-        foreach (int nunmero in numerossorteados) 
-        {
-            Debug.Log(nunmero);
-        }
-        
+
         Setup(numerossorteados);
         Janela.SetActive(true);
         Time.timeScale = 0f;
     }
 
-    //isso aqui � s� pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
-     int[] ItemRandom() // Erro
-     {
-        int[] numeros = new int[QuantiaEscolhida]; //cria um array com 3(ou+) espa�os
+    //isso aqui é só pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
+    int[] ItemRandom()
+    {
+        int[] numeros = new int[QuantiaEscolhida];
 
         for (int i = 0; i < QuantiaEscolhida; i++)
         {
-            bool jaExiste = false;
             int novoNumero;
-            while (jaExiste == false)
+            bool jaExiste;
+            do
             {
-                novoNumero = UnityEngine.Random.Range(1, ItensDisponiveis.Count + 1); // Sorteia de 1 a Quantia de itens disponiveis na lista
-
-                //Olho os n�meros que j� foram sorteados para ver se o novo j� existe
+                novoNumero = UnityEngine.Random.Range(1, ItensDisponiveis.Count + 1);
+                jaExiste = false;
                 for (int j = 0; j < i; j++)
                 {
                     if (numeros[j] == novoNumero)
                     {
+                        jaExiste = true;
                         break;
                     }
                 }
+            } while (jaExiste);
 
-                if (jaExiste == false)
-                {
-                    numeros[i] = novoNumero;
-                    jaExiste = true;
-                }
-            }
-        }  
+            numeros[i] = novoNumero;
+        }
         return numeros;
-     }
+    }
 
     void Setup(int[] numeros)
     {
@@ -99,16 +90,14 @@ public class LevelUP_Manager : MonoBehaviour
         ArmasScriptableObjects Terceiro = ItensDisponiveis[numeros[2] - 1];
         Texto03.text = Terceiro.nome;
         Logo03.GetComponent<Image>().sprite = Terceiro.imagem;
-
     }
-/*
-    public void PrimeiraOp��o()
+    public void PrimeiraOpção()
     {
         ArmasScriptableObjects primeiro = ItensDisponiveis[0];
 
         if (primeiro.nome == "Bola De Fogo")
         {
-            if (scriptFogo.isEnabled())
+            if (scriptFogo.isActiveAndEnabled)
             {
                 //buffa
             }
@@ -124,14 +113,74 @@ public class LevelUP_Manager : MonoBehaviour
             Debug.Log("Garras");
         }
 
-        if(primeiro.nome == "Magia")
+        if (primeiro.nome == "Magia")
+        {
+            Debug.Log("69");
+        }
+
+        Fechar();
+
+    }
+
+    public void SegundaOpção()
+    {
+        ArmasScriptableObjects segunda = ItensDisponiveis[1];
+
+        if (segunda.nome == "Bola De Fogo")
+        {
+            if (scriptFogo.isActiveAndEnabled)
+            {
+                //buffa
+            }
+            else
+            {
+                scriptFogo.enabled = true;
+            }
+        }
+
+        if (segunda.nome == "Garras")
+        {
+            Debug.Log("Garras");
+        }
+
+        if (segunda.nome == "Magia")
         {
             Debug.Log("69");
         }
 
         Fechar();
     }
-*/
+
+
+    public void TerceiraOpção()
+    {
+        ArmasScriptableObjects terceira = ItensDisponiveis[2];
+
+        if (terceira.nome == "Bola De Fogo")
+        {
+            if (scriptFogo.isActiveAndEnabled)
+            {
+                Debug.Log("Funcionou");
+            }
+            else
+            {
+                scriptFogo.enabled = true;
+            }
+        }
+
+        if (terceira.nome == "Garras")
+        {
+            Debug.Log("67");
+            Debug.Log("Garras");
+        }
+
+        if (terceira.nome == "Magia")
+        {
+            Debug.Log("69");
+        }
+
+        Fechar();
+    }
     void Fechar()
     {
         Time.timeScale = 1f;

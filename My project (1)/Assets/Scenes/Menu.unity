@@ -1349,7 +1349,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 546038293}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 368d5b10479359d4d9922557ffa82bc6, type: 3}
+  m_VideoClip: {fileID: 0}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -1393,7 +1393,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &620410935
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2068,6 +2068,7 @@ GameObject:
   - component: {fileID: 1024093615}
   - component: {fileID: 1024093614}
   - component: {fileID: 1024093613}
+  - component: {fileID: 1024093617}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -2165,6 +2166,22 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1024093617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1024093612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a8487ae0f9c98249af3c89a3e813708, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Fundo: {fileID: 546038293}
+  clip01: {fileID: 32900000, guid: bf66871683179914cb9e069571921bd7, type: 3}
+  clip02: {fileID: 32900000, guid: bb5d9caf24a23934e827f05ed2ffd845, type: 3}
+  clip03: {fileID: 32900000, guid: 368d5b10479359d4d9922557ffa82bc6, type: 3}
 --- !u!1 &1063114136
 GameObject:
   m_ObjectHideFlags: 0
@@ -2351,14 +2368,14 @@ RectTransform:
   m_GameObject: {fileID: 1072120893}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1.19, y: 1.19, z: 1.19}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1024093616}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.6192, y: -1.1746}
+  m_AnchoredPosition: {x: 0.61920166, y: -1.1746216}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1072120895
@@ -2430,7 +2447,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7e39a1effd3e834abf15ffdf842517f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Objeto: {fileID: 1072120893}
+  Objetos: []
   "multBalan\xE7o": 100
 --- !u!1 &1097259308
 GameObject:
@@ -2704,7 +2721,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1125904194
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2928,6 +2945,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1501385647
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1501385648}
+  - component: {fileID: 1501385650}
+  m_Layer: 0
+  m_Name: -- Objetos Vazios --
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1501385648
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501385647}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1501385650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501385647}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7e39a1effd3e834abf15ffdf842517f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objetos:
+  - {fileID: 1072120893}
+  "multBalan\xE7o": 70
 --- !u!1 &1571519473
 GameObject:
   m_ObjectHideFlags: 0
@@ -3741,6 +3805,7 @@ Animator:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1501385648}
   - {fileID: 9007960}
   - {fileID: 1097259309}
   - {fileID: 1024093616}

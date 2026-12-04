@@ -14,6 +14,12 @@ public class Roleta : MonoBehaviour
     private bool emRotacao = false;
     private float tempoParado = 0f;
 
+    public AudioSource audioSource;
+    public AudioSource audioSource01;
+    public AudioSource audioSourceMusicaOG;
+    public AudioClip Ganhar;
+    public AudioClip Girando;
+
     private void Awake()
     {
         // Pega o componente de texto de UI (Canvas) uma única vez
@@ -26,6 +32,9 @@ public class Roleta : MonoBehaviour
 
     private void OnEnable()
     {
+        audioSource01.mute = false;
+        audioSourceMusicaOG.mute = true;
+
         if (tmesh != null)
         {
             tmesh.SetActive(false);
@@ -54,6 +63,11 @@ public class Roleta : MonoBehaviour
                 StartCoroutine(FecharRoleta());
             }
         }
+
+        if (emRotacao)
+        {
+            audioSource.PlayOneShot(Girando);
+        }
     }
 
     public void rotate()
@@ -67,6 +81,8 @@ public class Roleta : MonoBehaviour
     }
     private IEnumerator FecharRoleta()
     {
+        audioSource.Stop();
+
         // Espera 2 segundos para o jogador ler o que ganhou
         yield return new WaitForSecondsRealtime(2f);
 
@@ -77,6 +93,8 @@ public class Roleta : MonoBehaviour
         Time.timeScale = 1f;
         if (painelRoleta != null)
         {
+            audioSource01.mute = true;
+            audioSourceMusicaOG.mute = false;
             painelRoleta.SetActive(false);
         }
     }
@@ -97,6 +115,8 @@ public class Roleta : MonoBehaviour
 
     public void Win(int Score)
     {
+        audioSource.PlayOneShot(Ganhar);
+
         if (tmesh != null)
         {
             tmesh.SetActive(true);

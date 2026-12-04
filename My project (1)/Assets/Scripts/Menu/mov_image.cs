@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Menu_FundoMexer : MonoBehaviour
+public class mov_image : MonoBehaviour
 {
     [SerializeField] private List<GameObject> Objetos = new List<GameObject>();
     [SerializeField] private float multBalanço = 20f;

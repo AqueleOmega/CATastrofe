@@ -10,6 +10,12 @@ public class ColisãoPlayer : MonoBehaviour
 
     public GameObject LevelUpWindow;
 
+    public AudioSource audioSource;
+
+    public AudioClip Bau;
+
+    public AudioClip levelUp;
+
     void Update()
     {
         if (Variaveis.vida < 0)
@@ -28,19 +34,19 @@ public class ColisãoPlayer : MonoBehaviour
         if (collision.gameObject.CompareTag("XP"))
         {
             Variaveis.xp += Variaveis.orbe_1;
-            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow);
+            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP2"))
         {
             Variaveis.xp += Variaveis.orbe_2;
-            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow);
+            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP3"))
         {
             Variaveis.xp += Variaveis.orbe_3;
-            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow);
+            nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("Cura"))
@@ -50,6 +56,8 @@ public class ColisãoPlayer : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Bau"))
         {
+            audioSource.PlayOneShot(Bau);
+
             scriptBau.AbrirBau();
 
             Destroy(collision.gameObject);

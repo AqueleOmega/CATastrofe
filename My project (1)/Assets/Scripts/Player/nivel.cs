@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class nivel : MonoBehaviour
 {
-    public static void ChecarNivel(Vector3 Position, GameObject prefab, GameObject LevelUpWindow)
+    public static void ChecarNivel(Vector3 Position, GameObject prefab, GameObject LevelUpWindow, AudioSource audioSource, AudioClip levelup)
     {
         while (Variaveis.xp >= Variaveis.levelup_xp)
         {
@@ -10,6 +10,8 @@ public class nivel : MonoBehaviour
             Variaveis.level++;
 
             Dano_PopUp.CreateLevel(Position, prefab);
+
+            audioSource.PlayOneShot(levelup);
 
             LevelUP_Manager gerenciador = LevelUpWindow.GetComponent<LevelUP_Manager>();
             gerenciador.AbrirMenu();

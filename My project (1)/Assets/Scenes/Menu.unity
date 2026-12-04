@@ -914,7 +914,7 @@ GameObject:
   - component: {fileID: 517917129}
   - component: {fileID: 517917128}
   m_Layer: 5
-  m_Name: Panel
+  m_Name: Creditos
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2105,7 +2105,6 @@ GameObject:
   - component: {fileID: 1024093614}
   - component: {fileID: 1024093613}
   - component: {fileID: 1024093617}
-  - component: {fileID: 1024093618}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -2219,22 +2218,6 @@ MonoBehaviour:
   clip01: {fileID: 32900000, guid: bf66871683179914cb9e069571921bd7, type: 3}
   clip02: {fileID: 32900000, guid: bb5d9caf24a23934e827f05ed2ffd845, type: 3}
   clip03: {fileID: 32900000, guid: 368d5b10479359d4d9922557ffa82bc6, type: 3}
---- !u!114 &1024093618
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1024093612}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b7e39a1effd3e834abf15ffdf842517f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Objetos:
-  - {fileID: 1072120893}
-  - {fileID: 620410934}
-  "multBalan\xE7o": 100
 --- !u!1 &1063114136
 GameObject:
   m_ObjectHideFlags: 0
@@ -2404,7 +2387,6 @@ GameObject:
   - component: {fileID: 1072120896}
   - component: {fileID: 1072120895}
   - component: {fileID: 1072120897}
-  - component: {fileID: 1072120898}
   m_Layer: 5
   m_Name: RawImage
   m_TagString: Untagged
@@ -2488,20 +2470,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &1072120898
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1072120893}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b7e39a1effd3e834abf15ffdf842517f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Objetos: []
-  "multBalan\xE7o": 100
 --- !u!1 &1097259308
 GameObject:
   m_ObjectHideFlags: 0

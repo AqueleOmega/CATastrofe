@@ -6,13 +6,19 @@ using static UnityEngine.GraphicsBuffer;
 
 public class Bala_Instanciada : MonoBehaviour
 {
+    public AudioSource audioSource;
+    public AudioClip Tiro;
+
     public Rigidbody2D rb;
     float velocidade = Variaveis.velocidade_bala;
     Transform Inimigo;
     GameObject enemy;
+    
 
     public void Chefe()
     {
+        audioSource = gameObject.GetComponent<AudioSource>();
+
         Inimigo = InimigoMaisPerto(); //pego o inimigo mais proximo
         Rotacionar(Inimigo); //rotaciono em direção dele
         rb.linearVelocity = transform.right * velocidade; //movo em direção do inimigo

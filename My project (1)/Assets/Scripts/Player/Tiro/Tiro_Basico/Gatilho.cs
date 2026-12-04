@@ -8,6 +8,8 @@ public class Gatilho : MonoBehaviour
     public GameObject modelo;
     Transform player_transform;
     Transform bala_transform;
+    public AudioSource audioSource;
+    public AudioClip Tiro;
 
     // Update is called once per frame
     void Start()
@@ -32,6 +34,9 @@ public class Gatilho : MonoBehaviour
 
             tiro.rb = Tiro_INST.GetComponent<Rigidbody2D>();
             //colocamos um rigidbody no objeto instaciado para ele conseguir se mover
+
+            audioSource.PlayOneShot(Tiro);
+            //toca o som de tiro
 
             tiro.Chefe();
             //chamamos o metodo chefe no script instaciado

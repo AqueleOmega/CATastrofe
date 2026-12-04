@@ -6,26 +6,39 @@ using UnityEngine;
 public class Menu_FundoMexer : MonoBehaviour
 {
     [SerializeField] private List<GameObject> Objetos = new List<GameObject>();
-    private Vector3 MousePos;
-    Vector2 imagemPosInicial;
-    [SerializeField] private float multBalanço;
+    [SerializeField] private float multBalanço = 20f;
+
+    private List<Vector3> posicoesIniciais = new List<Vector3>();
 
     void Start()
     {
         foreach (GameObject objeto in Objetos)
         {
-            imagemPosInicial = objeto.transform.position;
+            if (objeto != null)
+            {
+                posicoesIniciais.Add(objeto.transform.position);
+            }
         }
     }
 
-    void FixedUpdate()
+    void Update()
     {
-        //X = 0 a 1920, Y = 0 a 1080
-        foreach (GameObject objeto in Objetos)
+        Vector3 mousePos = Input.mousePosition;
+        Vector2 scalePos = new Vector2(
+            (mousePos.x - 960f) / -multBalanço,
+            (mousePos.y - 540f) / -multBalanço
+        );
+
+        for (int i = 0; i < Objetos.Count; i++)
         {
-            MousePos = Input.mousePosition;
-            Vector2 ScalePos = new Vector2((MousePos.x - 960) / -multBalanço, (MousePos.y - 540) / -multBalanço); //se tem alguma duvida fala comigo (jeony)
-            objeto.transform.position = new Vector3(imagemPosInicial.x + ScalePos.x, imagemPosInicial.y + ScalePos.y);
+            if (Objetos[i] != null)
+            {
+                Objetos[i].transform.position = new Vector3(
+                    posicoesIniciais[i].x + scalePos.x,
+                    posicoesIniciais[i].y + scalePos.y,
+                    posicoesIniciais[i].z
+                );
+            }
         }
     }
 }

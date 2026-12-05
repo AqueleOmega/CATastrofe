@@ -7,6 +7,9 @@ public class MainMenu : MonoBehaviour
     public GameObject painelCreditos;
     public GameObject botaoVoltarCreditos;
 
+    public AudioSource audioSource;
+    public AudioClip som;
+
     public void JogarJogo()
     {
         if (TransitionManager.Instance != null)
@@ -45,5 +48,10 @@ public class MainMenu : MonoBehaviour
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
         Application.Quit();
+    }
+
+    public void Barulho()
+    {
+        audioSource.PlayOneShot(som);
     }
 }

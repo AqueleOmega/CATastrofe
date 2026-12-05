@@ -91,11 +91,24 @@ public class Roleta : MonoBehaviour
             tmesh.SetActive(false);
         }
         Time.timeScale = 1f;
+        LigarMusicaPrincipal();
         if (painelRoleta != null)
         {
             audioSource01.mute = true;
-            audioSourceMusicaOG.mute = false;
             painelRoleta.SetActive(false);
+        }
+    }
+    private void LigarMusicaPrincipal()
+    {
+        if (audioSourceMusicaOG != null)
+        {
+            audioSourceMusicaOG.gameObject.SetActive(true);
+            audioSourceMusicaOG.mute = false;
+
+            if (!audioSourceMusicaOG.isPlaying)
+            {
+                audioSourceMusicaOG.Play();
+            }
         }
     }
 

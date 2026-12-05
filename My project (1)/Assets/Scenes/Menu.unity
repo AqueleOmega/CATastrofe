@@ -1338,7 +1338,7 @@ GameObject:
   - component: {fileID: 620410936}
   - component: {fileID: 620410937}
   m_Layer: 5
-  m_Name: MenuOpcoes(arrrastar)
+  m_Name: MenuOpcoes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1400,7 +1400,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 24c6127240aa4644ba205791a2ba9477, type: 3}
+  m_Resource: {fileID: 8300000, guid: a961ffc9f5083ba4aaa1a914094d53be, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1

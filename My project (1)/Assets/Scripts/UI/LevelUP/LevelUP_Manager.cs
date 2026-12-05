@@ -16,22 +16,16 @@ public class LevelUP_Manager : MonoBehaviour
     public GameObject Janela;
 
     [Header("Opção01")]
-    public GameObject Logo01;
     public TextMeshProUGUI Texto01;
 
     [Header("Opcão02")]
-    public GameObject Logo02;
     public TextMeshProUGUI Texto02;
-
-    [Header("Opcão03")]
-    public GameObject Logo03;
-    public TextMeshProUGUI Texto03;
 
     [Header("Scripts")]
     public BolaFogo_Gatilho scriptFogo;
 
 
-    int QuantiaEscolhida = 3;
+    //int QuantiaEscolhida = 3;
     public GameObject Player;
 
 
@@ -40,16 +34,17 @@ public class LevelUP_Manager : MonoBehaviour
         //nada
     }
 
-
+    
     public void AbrirMenu()
     {
-        int[] numerossorteados = ItemRandom();
-
-        Setup(numerossorteados);
+        Variaveis.levelup_xp = Mathf.CeilToInt(1.1f * Variaveis.levelup_xp);
+        Texto01.text = $"(lv. {Variaveis.Bala_Nivel})";
+        Texto02.text = $"(lv. {Variaveis.BolaFogo_Nivel})";
         Janela.SetActive(true);
         Time.timeScale = 0f;
     }
 
+    /*
     //isso aqui é só pra escolher 3 numeros aleatorios para sortar qual item aparece quando upa de nivel, pode esconder
     int[] ItemRandom()
     {
@@ -92,103 +87,184 @@ public class LevelUP_Manager : MonoBehaviour
         Texto03.text = Terceiro.nome;
         Logo03.GetComponent<Image>().sprite = Terceiro.imagem;
     }
+    */
+
     public void PrimeiraOpção()
     {
-        ArmasScriptableObjects primeiro = ItensDisponiveis[0];
-
-        if (primeiro.nome == "Bola De Fogo")
+        if (Variaveis.Bala_Nivel == 1)
         {
-            if (scriptFogo.isActiveAndEnabled)
-            {
-                Debug.Log("AUra");
-            }
-            else
-            {
-                scriptFogo.enabled = true;
-                Debug.Log("Aura");
-            }
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
         }
 
-        if (primeiro.nome == "Garras")
+        else if (Variaveis.Bala_Nivel == 2)
         {
-            Debug.Log("Garras");
+            Variaveis.dano_player += 4;
+            Variaveis.cooldown_bala /= 1.25f;
+            Variaveis.Bala_Nivel += 1;
         }
 
-        if (primeiro.nome == "Magia")
+        else if(Variaveis.Bala_Nivel == 3)
         {
-            Debug.Log("69");
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if(Variaveis.Bala_Nivel == 4)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.cooldown_bala /= 1.25f;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if(Variaveis.Bala_Nivel == 5)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else  if (Variaveis.Bala_Nivel == 6)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.cooldown_bala /= 1.25f;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if(Variaveis.Bala_Nivel > 6 && Variaveis.Bala_Nivel < 10)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if (Variaveis.Bala_Nivel == 10)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.cooldown_bala /= 1.4f;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if (Variaveis.Bala_Nivel > 10 && Variaveis.Bala_Nivel < 15)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if (Variaveis.Bala_Nivel == 15)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.cooldown_bala /= 1.25f;
+            Variaveis.Bala_Nivel += 1;
+        }
+
+        else if (Variaveis.Bala_Nivel > 15)
+        {
+            Variaveis.dano_player += 4;
+            Variaveis.Bala_Nivel += 1;
         }
 
         Fechar();
-
     }
 
     public void SegundaOpção()
     {
-        ArmasScriptableObjects segunda = ItensDisponiveis[1];
-
-        if (segunda.nome == "Bola De Fogo")
+        if (scriptFogo.isActiveAndEnabled == false)
         {
-            if (scriptFogo.isActiveAndEnabled)
-            {
-                Debug.Log("AUra");
-            }
-            else
-            {
-                scriptFogo.enabled = true;
-                Debug.Log("Aura");
-            }
+            scriptFogo.enabled = true;
+            Variaveis.BolaFogo_Nivel = 1;
+
         }
 
-        if (segunda.nome == "Garras")
+        if (Variaveis.BolaFogo_Nivel == 1)
         {
-            Debug.Log("Garras");
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Nivel += 1;
         }
 
-        if (segunda.nome == "Magia")
+        else if(Variaveis.BolaFogo_Nivel == 2)
         {
-            Debug.Log("69");
+            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
+            Variaveis.BolaFogo_Velocidade += 1;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if(Variaveis.BolaFogo_Nivel == 3)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if(Variaveis.BolaFogo_Nivel == 4)
+        {
+            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
+            Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if(Variaveis.BolaFogo_Nivel == 5)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if(Variaveis.BolaFogo_Nivel == 6)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
+            Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+        else if(Variaveis.BolaFogo_Nivel > 6 && Variaveis.BolaFogo_Nivel < 10)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if (Variaveis.BolaFogo_Nivel == 10)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Cooldown /= 1.4f; 
+            Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if (Variaveis.BolaFogo_Nivel > 10 && Variaveis.BolaFogo_Nivel < 15)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if (Variaveis.BolaFogo_Nivel == 15)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
+            Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Nivel += 1;
+        }
+
+        else if (Variaveis.BolaFogo_Nivel > 15)
+        {
+            Variaveis.BolaFogo_DanoTiro += 4;
+            Variaveis.BolaFogo_DanoLava += 4;
+            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
+            Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Nivel += 1;
         }
 
         Fechar();
     }
 
-
-    public void TerceiraOpção()
-    {
-        ArmasScriptableObjects terceira = ItensDisponiveis[2];
-
-        if (terceira.nome == "Bola De Fogo")
-        {
-            if (scriptFogo.isActiveAndEnabled)
-            {
-                Debug.Log("Funcionou");
-                Debug.Log("AUra");
-            }
-            else
-            {
-                scriptFogo.enabled = true;
-                Debug.Log("Aura");
-            }
-        }
-
-        if (terceira.nome == "Garras")
-        {
-            Debug.Log("67");
-            Debug.Log("Garras");
-        }
-
-        if (terceira.nome == "Magia")
-        {
-            Debug.Log("69");
-        }
-
-        Fechar();
-    }
     void Fechar()
     {
+        GanharVida.Life_Change(1);
         Time.timeScale = 1f;
-        Variaveis.levelup_xp = Mathf.CeilToInt(1.1f * Variaveis.levelup_xp);
         Janela.SetActive(false);
     }
 }

@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -115}
+  m_AnchoredPosition: {x: -3148, y: 0}
   m_SizeDelta: {x: 176.2736, y: 87.6978}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &78122861
@@ -205,6 +205,7 @@ GameObject:
   - component: {fileID: 264498124}
   - component: {fileID: 264498123}
   - component: {fileID: 264498125}
+  - component: {fileID: 264498126}
   m_Layer: 0
   m_Name: --Objeto vazio--
   m_TagString: Untagged
@@ -250,11 +251,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2cd4d80ceb076594f996201f64dbafe8, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.55
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -336,6 +337,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &264498126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 264498122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7e39a1effd3e834abf15ffdf842517f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Objetos:
+  - {fileID: 2124979871}
+  "multBalan\xE7o": 3000
 --- !u!1 &281659878
 GameObject:
   m_ObjectHideFlags: 0
@@ -1066,9 +1082,9 @@ Transform:
   m_GameObject: {fileID: 2124979871}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -31.9064, y: -15.0648, z: -5.5209045}
-  m_LocalScale: {x: 4487.1245, y: 3461.06, z: 380.08}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: -959.66, y: -540.07, z: 0}
+  m_LocalScale: {x: 10.37, y: 10.37, z: 10.37}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 815217753}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1116,12 +1132,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -6656925128224808996, guid: aa17065f1abda59458744d01c795944b, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 3d68731d9c3db8649880801cffce5af2, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.44, y: 1.44}
+  m_Size: {x: 1.92, y: 1.08}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

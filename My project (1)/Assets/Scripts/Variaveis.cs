@@ -14,11 +14,13 @@ public static class Variaveis
     public static float tempo_popup_dano_na_tela = 0.8f;
 
     //bala inicial
+    public static float Bala_Nivel = 1; //add
     public static float velocidade_bala = 6;
     public static float cooldown_bala = 1.5f;
     public static int dano_player = 8;
 
     //Bola de Fogo
+    public static float BolaFogo_Nivel = 0; //add
     public static float BolaFogo_Velocidade = 6;
     public static float BolaFogo_Cooldown = 4;
     public static int BolaFogo_DanoTiro = 10;
@@ -51,19 +53,19 @@ public static class Variaveis
     //variaveis inimigo2
     public static float dano_inimigo2 = 10;
     public static float xp_inimigo2 = 5;
-    public static float vida_max_inimigo2 = 33;
-    public static float velocidade_inimigo2 = 3.5f;
+    public static float vida_max_inimigo2 = 17;
+    public static float velocidade_inimigo2 = 2f;
 
     //variaveis inimigo3
     public static float dano_inimigo3 = 17;
     public static float xp_inimigo3 = 5;
-    public static float vida_max_inimigo3 = 71;
-    public static float velocidade_inimigo3 = 4;
+    public static float vida_max_inimigo3 = 40;
+    public static float velocidade_inimigo3 = 2f;
 
     //variaveis XP
     public static float orbe_1 = 3;
-    public static float orbe_2 = 9;
-    public static float orbe_3 = 18;
+    public static float orbe_2 = 5;
+    public static float orbe_3 = 9;
     public static float velocidade_xp = 6;
     public static float tamanho_coletor_xp = 3;
 

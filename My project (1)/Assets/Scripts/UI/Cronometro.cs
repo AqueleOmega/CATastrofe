@@ -8,6 +8,8 @@ public class Cronometro : MonoBehaviour
     public GameObject Roleta;
     bool First = false; 
     bool Second = false;
+    bool Third = false;
+    bool Fourth = false;
     bool Roletainicia = false;
     
     // Update is called once per frame
@@ -34,16 +36,30 @@ public class Cronometro : MonoBehaviour
 
         if (Mathf.CeilToInt(Variaveis.segundos) % 20 == 0 && First == false)
         {
-            Variaveis.cooldowninimigos = 0.7f;
-            Variaveis.inimigos_maximos = 50;
+            Variaveis.cooldowninimigos = 0.8f;
+            Variaveis.inimigos_maximos = 30;
             First = true;
         }
 
         if (Mathf.CeilToInt(Variaveis.segundos) % 60 == 0 && Second == false)
         {
             Variaveis.cooldowninimigos = 1f;
-            Variaveis.inimigos_maximos = 10;
+            Variaveis.inimigos_maximos = 20;
             Second = true;
+        }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) % 90 == 0 && Third == false)
+        {
+            Variaveis.cooldowninimigos = 0.7f;
+            Variaveis.inimigos_maximos = 200;
+            Third = true;
+        }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) % 180 == 0 && Fourth == false)
+        {
+            Variaveis.cooldowninimigos = 0.02f;
+            Variaveis.inimigos_maximos = 1000;
+            Fourth = true;
         }
 
 

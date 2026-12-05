@@ -31,6 +31,7 @@ public class Voltar : MonoBehaviour
         Variaveis.velocidade_bala = 6;
         Variaveis.cooldown_bala = 1.5f;
         Variaveis.dano_player = 8;
+        Variaveis.Bala_Nivel = 1;
 
         //Bola de Fogo
         Variaveis.BolaFogo_Velocidade = 6;
@@ -38,6 +39,7 @@ public class Voltar : MonoBehaviour
         Variaveis.BolaFogo_DanoTiro = 10;
         Variaveis.BolaFogo_DanoLava = 38; //divide por 100 quando é aplicado (ex: 38 vira 0.38 por tick)
         Variaveis.BolaFogo_LavaTempo = 3;
+        Variaveis.BolaFogo_Nivel = 0;
 
         //variaveis UI
         Variaveis.segundos = 0;
@@ -59,19 +61,19 @@ public class Voltar : MonoBehaviour
         //variaveis inimigo2
         Variaveis.dano_inimigo2 = 10;
         Variaveis.xp_inimigo2 = 5;
-        Variaveis.vida_max_inimigo2 = 33;
-        Variaveis.velocidade_inimigo2 = 3.5f;
+        Variaveis.vida_max_inimigo2 = 17;
+        Variaveis.velocidade_inimigo2 = 2f;
 
         //variaveis inimigo3
         Variaveis.dano_inimigo3 = 17;
         Variaveis.xp_inimigo3 = 5;
-        Variaveis.vida_max_inimigo3 = 71;
-        Variaveis.velocidade_inimigo3 = 4;
+        Variaveis.vida_max_inimigo3 = 40;
+        Variaveis.velocidade_inimigo3 = 2f;
 
         //variaveis XP
         Variaveis.orbe_1 = 3;
-        Variaveis.orbe_2 = 9;
-        Variaveis.orbe_3 = 18;
+        Variaveis.orbe_2 = 5;
+        Variaveis.orbe_3 = 9;
         Variaveis.velocidade_xp = 6;
         Variaveis.tamanho_coletor_xp = 3;
     }

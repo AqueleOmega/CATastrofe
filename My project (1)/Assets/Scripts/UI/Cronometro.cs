@@ -65,7 +65,7 @@ public class Cronometro : MonoBehaviour
         {
             Debug.Log("4");
             Variaveis.cooldowninimigos = 0.2f;
-            Variaveis.inimigos_maximos = 100;
+            Variaveis.inimigos_maximos = 300;
             Fourth = true;
         }
 
@@ -75,6 +75,15 @@ public class Cronometro : MonoBehaviour
             Variaveis.cooldowninimigos = 0.02f;
             Variaveis.velocidade_inimigo3 = 5f;
             Variaveis.inimigos_maximos = 1000;
+            Fourth = true;
+        }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) == 240 && Fifth == false)
+        {
+            Debug.Log("5");
+            Variaveis.cooldowninimigos = 0.01f;
+            Variaveis.velocidade_inimigo3 = 6f;
+            Variaveis.inimigos_maximos = 10000;
             Fourth = true;
         }
 

@@ -158,7 +158,8 @@ public class LevelUP_Manager : MonoBehaviour
 
         else if (Variaveis.Bala_Nivel > 15)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 1;
+            Variaveis.cooldown_bala /= 1.25f;
             Variaveis.Bala_Nivel += 1;
         }
 
@@ -174,7 +175,7 @@ public class LevelUP_Manager : MonoBehaviour
 
         }
 
-        if (Variaveis.BolaFogo_Nivel == 1)
+        else if (Variaveis.BolaFogo_Nivel == 1)
         {
             Variaveis.BolaFogo_DanoTiro += 4;
             Variaveis.BolaFogo_DanoLava += 4;
@@ -253,8 +254,8 @@ public class LevelUP_Manager : MonoBehaviour
         {
             Variaveis.BolaFogo_DanoTiro += 4;
             Variaveis.BolaFogo_DanoLava += 4;
-            Variaveis.BolaFogo_Cooldown /= 1.25f; // um quarto
             Variaveis.BolaFogo_Velocidade += 2;
+            Variaveis.BolaFogo_Cooldown /= 1.1f;
             Variaveis.BolaFogo_Nivel += 1;
         }
 

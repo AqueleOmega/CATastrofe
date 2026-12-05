@@ -10,6 +10,8 @@ public class Cronometro : MonoBehaviour
     bool Second = false;
     bool Third = false;
     bool Fourth = false;
+
+    bool Fifth = false;
     bool Roletainicia = false;
     
     // Update is called once per frame
@@ -61,6 +63,15 @@ public class Cronometro : MonoBehaviour
             Variaveis.inimigos_maximos = 1000;
             Fourth = true;
         }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) % 200 == 0 && Fifth == false)
+        {
+            Variaveis.cooldowninimigos = 0.02f;
+            Variaveis.velocidade_inimigo3 = 5f;
+            Variaveis.inimigos_maximos = 1000;
+            Fourth = true;
+        }
+
 
 
         // Ativa a roleta a cada x minutos

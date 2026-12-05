@@ -899,7 +899,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Objetos:
   - {fileID: 1542771829}
-  "multBalan\xE7o": 3000
+  "multBalan\xE7o": 30
 --- !u!1 &828885311
 GameObject:
   m_ObjectHideFlags: 0

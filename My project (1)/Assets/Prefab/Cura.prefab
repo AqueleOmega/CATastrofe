@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 9070050496693516520}
   - component: {fileID: 431556903655537227}
   - component: {fileID: 2400231678287952839}
+  - component: {fileID: 2604449841533274187}
   m_Layer: 0
   m_Name: Cura
   m_TagString: Cura
@@ -134,3 +135,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.38777667, y: 0.5121211}
   m_EdgeRadius: 0
+--- !u!114 &2604449841533274187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3294034297562036116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12a9683239a336e40b866db3a6bcf9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

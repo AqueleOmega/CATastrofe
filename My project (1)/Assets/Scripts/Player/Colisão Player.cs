@@ -16,6 +16,8 @@ public class ColisãoPlayer : MonoBehaviour
 
     public AudioClip levelUp;
 
+    public AudioClip cura;
+
     void Update()
     {
         if (Variaveis.vida < 0)
@@ -51,6 +53,7 @@ public class ColisãoPlayer : MonoBehaviour
         }
         if (collision.gameObject.CompareTag("Cura"))
         {
+            audioSource.PlayOneShot(cura);
             GanharVida.Life_Change(4);
             Destroy(collision.gameObject);
         }

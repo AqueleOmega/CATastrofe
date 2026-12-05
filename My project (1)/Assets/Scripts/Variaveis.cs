@@ -64,8 +64,8 @@ public static class Variaveis
 
     //variaveis XP
     public static float orbe_1 = 3;
-    public static float orbe_2 = 5;
-    public static float orbe_3 = 9;
+    public static float orbe_2 = 25;
+    public static float orbe_3 = 45;
     public static float velocidade_xp = 6;
     public static float tamanho_coletor_xp = 3;
 

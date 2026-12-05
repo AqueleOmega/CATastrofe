@@ -72,8 +72,8 @@ public class Voltar : MonoBehaviour
 
         //variaveis XP
         Variaveis.orbe_1 = 3;
-        Variaveis.orbe_2 = 5;
-        Variaveis.orbe_3 = 9;
+        Variaveis.orbe_2 = 25;
+        Variaveis.orbe_3 = 45;
         Variaveis.velocidade_xp = 6;
         Variaveis.tamanho_coletor_xp = 3;
     }

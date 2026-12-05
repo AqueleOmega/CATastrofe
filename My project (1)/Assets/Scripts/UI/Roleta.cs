@@ -96,7 +96,18 @@ public class Roleta : MonoBehaviour
         {
             audioSource01.mute = true;
             painelRoleta.SetActive(false);
+            StartCoroutine(XP());
         }
+    }
+
+    IEnumerator XP()
+    {
+        float tamanhoOG = Variaveis.tamanho_coletor_xp;
+        tamanho_circulo.Mudar_Alcance_XP(10000);
+        Variaveis.velocidade_xp *= 3;
+        yield return new WaitForSeconds(1);
+        Variaveis.velocidade_xp /= 3;
+        tamanho_circulo.Mudar_Alcance_XP(tamanhoOG);
     }
     private void LigarMusicaPrincipal()
     {

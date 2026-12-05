@@ -18,10 +18,11 @@ public class Cronometro : MonoBehaviour
     void Update()
     {
         Variaveis.segundos += Time.deltaTime * Variaveis.acel_tempo;
-        float tempoarrendodado = Mathf.CeilToInt(Variaveis.segundos);
+        float tempoarrendodado = Mathf.CeilToInt(Variaveis.segundos) - Variaveis.minutos * 60;
         if (tempoarrendodado >= 60)
         {
-            Variaveis.segundos -= 60;
+            Debug.Log(tempoarrendodado);
+            tempoarrendodado -= 60;
             Variaveis.minutos += 1;
             Roletainicia = false;
         }
@@ -36,36 +37,41 @@ public class Cronometro : MonoBehaviour
             cronometro.text = "Tempo: " + Variaveis.minutos + "m" + tempoarrendodado + "s";
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) % 20 == 0 && First == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 20 && First == false)
         {
+            Debug.Log("1");
             Variaveis.cooldowninimigos = 0.8f;
             Variaveis.inimigos_maximos = 30;
             First = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) % 60 == 0 && Second == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 60 && Second == false)
         {
-            Variaveis.cooldowninimigos = 1f;
+            Debug.Log("2");
+            Variaveis.cooldowninimigos = 2f;
             Variaveis.inimigos_maximos = 20;
             Second = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) % 90 == 0 && Third == false)
+        if(Mathf.CeilToInt(Variaveis.segundos) == 90 && Third == false)
         {
-            Variaveis.cooldowninimigos = 0.7f;
-            Variaveis.inimigos_maximos = 200;
+            Debug.Log("3");
+            Variaveis.cooldowninimigos = 0.3f;
+            Variaveis.inimigos_maximos = 100;
             Third = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) % 180 == 0 && Fourth == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 180 && Fourth == false)
         {
-            Variaveis.cooldowninimigos = 0.02f;
-            Variaveis.inimigos_maximos = 1000;
+            Debug.Log("4");
+            Variaveis.cooldowninimigos = 0.2f;
+            Variaveis.inimigos_maximos = 100;
             Fourth = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) % 200 == 0 && Fifth == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 200 && Fifth == false)
         {
+            Debug.Log("5");
             Variaveis.cooldowninimigos = 0.02f;
             Variaveis.velocidade_inimigo3 = 5f;
             Variaveis.inimigos_maximos = 1000;
@@ -80,6 +86,15 @@ public class Cronometro : MonoBehaviour
             Roleta.SetActive(true);
             Roletainicia = true;
             Time.timeScale = 0f;
+        }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) % 60 == 0) 
+        {
+            tamanho_circulo.Mudar_Alcance_XP(1000);
+        }
+        else
+        {
+            tamanho_circulo.Mudar_Alcance_XP(Variaveis.tamanho_coletor_xp);
         }
     }
 }

@@ -38,12 +38,15 @@ public class Inimigo02 : MonoBehaviour
 
         int spawnCura = Random.Range(1,101);
 
-        if (spawnCura < 7)
+        if (spawnCura < 3)
         {
             Instantiate(prefab_cura, transform.position,Quaternion.identity);
         }
         Destroy(gameObject, 0.7f);
-        Instantiate(prefab_xp, transform.position, Quaternion.identity);
+        if (Random.Range(1, 6) == 1)
+        {
+            Instantiate(prefab_xp, transform.position, Quaternion.identity);
+        }
         Variaveis.inimigos_atuais -= 1;
     }
 

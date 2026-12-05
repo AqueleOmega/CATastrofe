@@ -8,12 +8,28 @@ public class Dano_PopUp : MonoBehaviour
 
     public static void Create (Vector3 position, float Damage, GameObject pf_dano)
     {
-        GameObject popup_danoTransform = Instantiate(pf_dano, Vector3.zero, Quaternion.identity);
-        popup_danoTransform.transform.position = position;
-        Dano_PopUp dano_script = popup_danoTransform.GetComponent<Dano_PopUp>();
-        TextMeshPro textmesh = popup_danoTransform.GetComponent<TextMeshPro>();
-        dano_script.Setup(Damage, textmesh);
-        dano_script.StartCoroutine(dano_script.Animacao(popup_danoTransform));
+        if (Damage < 4)
+        {
+            int Sorteio = Random.Range(1, 5);
+            if (Sorteio == 4)
+            {
+                GameObject popup_danoTransform = Instantiate(pf_dano, Vector3.zero, Quaternion.identity);
+                popup_danoTransform.transform.position = position;
+                Dano_PopUp dano_script = popup_danoTransform.GetComponent<Dano_PopUp>();
+                TextMeshPro textmesh = popup_danoTransform.GetComponent<TextMeshPro>();
+                dano_script.Setup(Damage, textmesh);
+                dano_script.StartCoroutine(dano_script.Animacao(popup_danoTransform));
+            }
+        }
+        else
+        {
+            GameObject popup_danoTransform = Instantiate(pf_dano, Vector3.zero, Quaternion.identity);
+            popup_danoTransform.transform.position = position;
+            Dano_PopUp dano_script = popup_danoTransform.GetComponent<Dano_PopUp>();
+            TextMeshPro textmesh = popup_danoTransform.GetComponent<TextMeshPro>();
+            dano_script.Setup(Damage, textmesh);
+            dano_script.StartCoroutine(dano_script.Animacao(popup_danoTransform));
+        }
     }
 
     public static void CreateLevel(Vector3 position, GameObject pf_dano)

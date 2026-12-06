@@ -35,7 +35,6 @@ public class ColisãoPlayer : MonoBehaviour
         //xps
         if (collision.gameObject.CompareTag("XP"))
         {
-            collision.GetComponent<IrAtePlayer>().enabled = true;
             Variaveis.xp += Variaveis.orbe_1;
             nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
@@ -61,9 +60,7 @@ public class ColisãoPlayer : MonoBehaviour
         if (collision.gameObject.CompareTag("Bau"))
         {
             audioSource.PlayOneShot(Bau);
-
             scriptBau.AbrirBau();
-
             Destroy(collision.gameObject);
         }
     }

@@ -35,18 +35,21 @@ public class ColisãoPlayer : MonoBehaviour
         //xps
         if (collision.gameObject.CompareTag("XP"))
         {
+            collision.gameObject.GetComponent<IrAtePlayer>().enabled = true;
             Variaveis.xp += Variaveis.orbe_1;
             nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP2"))
         {
+            collision.gameObject.GetComponent<IrAtePlayer>().enabled = true;
             Variaveis.xp += Variaveis.orbe_2;
             nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);
         }
         if (collision.gameObject.CompareTag("XP3"))
         {
+            collision.gameObject.GetComponent<IrAtePlayer>().enabled = true;
             Variaveis.xp += Variaveis.orbe_3;
             nivel.ChecarNivel(transform.position, prefabLevelUp, LevelUpWindow, audioSource, levelUp);
             Destroy(collision.gameObject);

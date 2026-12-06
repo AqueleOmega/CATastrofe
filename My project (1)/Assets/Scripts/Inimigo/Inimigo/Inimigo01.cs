@@ -42,7 +42,19 @@ public class Inimigo01 : MonoBehaviour
             Instantiate(prefab_cura,transform.position,Quaternion.identity);
         }
         Destroy(gameObject, 0.7f);
-        Instantiate(prefab_xp, transform.position, Quaternion.identity);
+        if (Variaveis.minutos < 1)
+        {
+            
+           Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            
+        }
+        else
+        {
+            if (Random.Range(1, 3) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
+        }
         Variaveis.inimigos_atuais -= 1;
     }
 

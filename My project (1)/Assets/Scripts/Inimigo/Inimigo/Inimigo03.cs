@@ -42,11 +42,21 @@ public class Inimigo3 : MonoBehaviour
             Instantiate(prefab_cura,transform.position,Quaternion.identity);
         }
         Destroy(gameObject, 0.7f);
-        if(Random.Range(1,6) == 1)
+        if(Variaveis.minutos < 4)
         {
-            Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            if (Random.Range(1, 6) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
         }
-        Variaveis.inimigos_atuais -= 1;
+        else
+        {
+            if (Random.Range(1, 24) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
+        }
+            Variaveis.inimigos_atuais -= 1;
     }
 
     void OnTriggerEnter2D(Collider2D col)

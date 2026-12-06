@@ -50,6 +50,7 @@ public class Cronometro : MonoBehaviour
             Debug.Log("2");
             Variaveis.cooldowninimigos = 2f;
             Variaveis.inimigos_maximos = 20;
+            Variaveis.xp_inimigo1 *= 2;
             Second = true;
         }
 
@@ -84,6 +85,7 @@ public class Cronometro : MonoBehaviour
             Variaveis.cooldowninimigos = 0.01f;
             Variaveis.velocidade_inimigo3 = 6f;
             Variaveis.inimigos_maximos = 10000;
+            Variaveis.xp_inimigo3 *= 4;
             Fourth = true;
         }
 

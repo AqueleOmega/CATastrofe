@@ -1,16 +1,15 @@
 using UnityEngine;
 
-public class Inimigo02 : MonoBehaviour
+public class Inimigo3 : MonoBehaviour
 {
-    float VidaMaxima = Variaveis.vida_max_inimigo2;
+    float VidaMaxima = Variaveis.vida_max_inimigo3;
     float VidaAtual;
-    float xp = Variaveis.xp_inimigo2;
-    float velocidade = Variaveis.velocidade_inimigo2;
+    float velocidade = Variaveis.velocidade_inimigo3;
     public Rigidbody2D rb;
-    public GameObject lava_prefab;
     public GameObject prefab_dano;
     public GameObject prefab_xp;
     public GameObject prefab_cura;
+    public GameObject lava_prefab;
     Transform player_transform;
     private Animator animator;
     private bool morreu = false;
@@ -37,24 +36,32 @@ public class Inimigo02 : MonoBehaviour
         if (col != null) col.enabled = false;
 
         int spawnCura = Random.Range(1,101);
-
         if (spawnCura < 3)
         {
-            Instantiate(prefab_cura, transform.position,Quaternion.identity);
+            Instantiate(prefab_cura,transform.position,Quaternion.identity);
         }
         Destroy(gameObject, 0.7f);
-        if (Random.Range(1, 6) == 1)
+        if(Variaveis.minutos < 4)
         {
-            Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            if (Random.Range(1, 6) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
         }
-        Variaveis.inimigos_atuais -= 1;
+        else
+        {
+            if (Random.Range(1, 24) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
+        }
+            Variaveis.inimigos_atuais -= 1;
     }
 
     void OnTriggerEnter2D(Collider2D col)
     {
         if (col.gameObject.CompareTag("Bala"))
         {
-            if (morreu) return;
             Destroy(col.gameObject);
             float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
             VidaAtual -= dano;

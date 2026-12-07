@@ -16,8 +16,8 @@ public static class Variaveis
     //bala inicial
     public static float Bala_Nivel = 1; //add
     public static float velocidade_bala = 6;
-    public static float cooldown_bala = 1.5f;
-    public static int dano_player = 8;
+    public static float cooldown_bala = 1.5f; //1.5f
+    public static int dano_player = 8; //8
 
     //Bola de Fogo
     public static float BolaFogo_Nivel = 0; //add
@@ -61,6 +61,11 @@ public static class Variaveis
     public static float xp_inimigo3 = 5;
     public static float vida_max_inimigo3 = 40;
     public static float velocidade_inimigo3 = 2f;
+
+    //variaveis slime rei
+    public static float slimeReiVidaMaxima = 10000;
+    public static float slimeReiDano = 20;
+    public static float slimeReiVelocidade = 2f;
 
     //variaveis XP
     public static float orbe_1 = 3;

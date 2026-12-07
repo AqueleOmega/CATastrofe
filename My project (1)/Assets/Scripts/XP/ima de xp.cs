@@ -3,7 +3,6 @@ using Unity.Mathematics;
 
 public class IrAtePlayer : MonoBehaviour
 {
-    bool target = false;
     Transform player_transform;
     Rigidbody2D rb;
 

@@ -9,6 +9,11 @@ public class Roleta_Selecionar : MonoBehaviour
         EventSystem.current.SetSelectedGameObject(gameObject);
     }
 
+    private void OnEnable()
+    {
+        EventSystem.current.SetSelectedGameObject(gameObject);
+    }
+
     // Update is called once per frame
     void Update()
     {

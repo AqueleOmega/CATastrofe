@@ -63,9 +63,17 @@ public static class Variaveis
     public static float velocidade_inimigo3 = 2f;
 
     //variaveis slime rei
-    public static float slimeReiVidaMaxima = 10000;
-    public static float slimeReiDano = 20;
-    public static float slimeReiVelocidade = 2f;
+    public static float slimeReiVidaMaxima = 100000;
+    public static float slimeReiDano = 50;
+    public static float slimeReiVelocidade = 5f;
+
+    //variaveis slime
+    public static float slimeVidaMaxima = 3000;
+    public static float slimeDano = 20;
+    public static float slimeVelocidade = 4f;
+
+    //variaveis artefatos
+    public static bool ArtefatoEstrela = false;
 
     //variaveis XP
     public static float orbe_1 = 3;

@@ -6,10 +6,24 @@ public class Bau_Mestre : MonoBehaviour
 {
     public GameObject painel_bau;
     public GameObject Roleta;
+    public GameObject deathButton;
+    public GameObject starButton;
 
     public void AbrirBau()
     {
         Time.timeScale = 0;
+
+        deathButton.SetActive(true);
+        starButton.SetActive(true);
+
+        if(Variaveis.ArtefatoEstrela == false)
+        {
+            EsconderMorte();
+        }
+        else
+        {
+            EsconderEstrela();
+        }
         painel_bau.SetActive(true);
         
     }
@@ -43,5 +57,19 @@ public class Bau_Mestre : MonoBehaviour
     public void Morrer()
     {
         Variaveis.vida = -2;
+    }
+
+    public void Estrela()
+    {
+        Variaveis.ArtefatoEstrela = true;
+    }
+
+    public void EsconderMorte()
+    {
+        deathButton.SetActive(false);
+    }
+    public void EsconderEstrela()
+    {
+        starButton.SetActive(false);
     }
 }

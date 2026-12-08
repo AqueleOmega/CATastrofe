@@ -9,6 +9,7 @@ public class slime_rei : MonoBehaviour
     public Rigidbody2D rb;
     public GameObject prefab_dano;
     public GameObject prefab_xp;
+    public GameObject prefab_slime;
     public GameObject lava_prefab;
     private Transform player_transform;
     private Animator animator;
@@ -42,8 +43,21 @@ public class slime_rei : MonoBehaviour
             Destroy(col.gameObject);
             float dano = Mathf.RoundToInt(Random.Range(Variaveis.dano_player / 1.20f, Variaveis.dano_player * 1.20f));
             VidaAtual -= dano;
-            Dano_PopUp.Create(transform.position, dano, prefab_dano);
+            Dano_PopUp.Create(transform.position + new Vector3(0, 4f, 0), dano, prefab_dano);
             BolaFogo_Instanciada.LavaSpawn(transform, lava_prefab);
+            if (VidaAtual <= 0)
+            {
+                Morte();
+            }
+        }
+    }
+    private void OnTriggerStay2D(Collider2D col)
+    {
+        if (col.gameObject.CompareTag("Lava"))
+        {
+            float dano = Mathf.RoundToInt(Random.Range(Variaveis.BolaFogo_DanoLava / 1.20f, Variaveis.BolaFogo_DanoLava * 1.20f));
+            VidaAtual -= dano / 100;
+            Dano_PopUp.Create(transform.position + new Vector3(0, 4f, 0), dano / 100, prefab_dano);
             if (VidaAtual <= 0)
             {
                 Morte();
@@ -62,10 +76,17 @@ public class slime_rei : MonoBehaviour
             animator.SetTrigger("morrer");
         }
 
+        
 
         rb.linearVelocity = Vector2.zero;
 
         Destroy(gameObject, 0.7f);
+
+        Instantiate(prefab_slime, transform.position + new Vector3(0, 2f, 0), Quaternion.identity);
+        Instantiate(prefab_slime, transform.position + new Vector3(0, -2f, 0), Quaternion.identity);
+        Instantiate(prefab_slime, transform.position + new Vector3(2f, 0, 0), Quaternion.identity);
+        Instantiate(prefab_slime, transform.position + new Vector3(-2f, 0, 0), Quaternion.identity);
+
         if (Variaveis.minutos < 1)
         {
 

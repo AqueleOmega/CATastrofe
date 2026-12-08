@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7776009055209534516}
   - component: {fileID: 7753306470037393134}
   - component: {fileID: 8747155868379374950}
+  - component: {fileID: -5831093872770700965}
   m_Layer: 0
   m_Name: Tiro
   m_TagString: Bala
@@ -152,3 +153,17 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &-5831093872770700965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5690393761831948569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7089da660bcddf442af27336a6041070, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Tiro: {fileID: 8300000, guid: 03548d955468b71409eba728d7048683, type: 3}
+  rb: {fileID: 7753306470037393134}

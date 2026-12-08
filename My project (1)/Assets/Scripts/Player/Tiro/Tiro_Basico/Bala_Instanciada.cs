@@ -6,7 +6,7 @@ using static UnityEngine.GraphicsBuffer;
 
 public class Bala_Instanciada : MonoBehaviour
 {
-    public AudioSource audioSource;
+    AudioSource audioSource;
     public AudioClip Tiro;
 
     public Rigidbody2D rb;
@@ -28,6 +28,7 @@ public class Bala_Instanciada : MonoBehaviour
 
     void Start()
     {
+        Chefe();
         StartCoroutine(Morte());
     }
     public Transform InimigoMaisPerto()

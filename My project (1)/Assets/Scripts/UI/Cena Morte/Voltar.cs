@@ -76,5 +76,8 @@ public class Voltar : MonoBehaviour
         Variaveis.orbe_3 = 45;
         Variaveis.velocidade_xp = 6;
         Variaveis.tamanho_coletor_xp = 3;
-    }
+
+        //variaveis artefatos
+        Variaveis.ArtefatoEstrela = false;
+}
 }

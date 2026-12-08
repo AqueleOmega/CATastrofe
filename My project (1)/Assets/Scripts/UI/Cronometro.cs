@@ -6,12 +6,14 @@ public class Cronometro : MonoBehaviour
 {
     public Text cronometro;
     public GameObject Roleta;
+    public GameObject prefabSlimeRei;
     bool First = false; 
     bool Second = false;
     bool Third = false;
     bool Fourth = false;
-
     bool Fifth = false;
+    bool Sixth = false;
+    bool Seventh = false;
     bool Roletainicia = false;
     
     // Update is called once per frame
@@ -76,17 +78,24 @@ public class Cronometro : MonoBehaviour
             Variaveis.cooldowninimigos = 0.02f;
             Variaveis.velocidade_inimigo3 = 5f;
             Variaveis.inimigos_maximos = 1000;
-            Fourth = true;
+            Fifth = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) == 240 && Fifth == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 240 && Sixth == false)
         {
             Debug.Log("5");
-            Variaveis.cooldowninimigos = 0.01f;
+            Variaveis.cooldowninimigos = 0.02f;
             Variaveis.velocidade_inimigo3 = 6f;
-            Variaveis.inimigos_maximos = 10000;
+            Variaveis.inimigos_maximos = 1000;
             Variaveis.xp_inimigo3 *= 4;
-            Fourth = true;
+            Sixth = true;
+        }
+
+        if (Mathf.CeilToInt(Variaveis.segundos) == 250 && Seventh == false)
+        {
+            Debug.Log("6");
+            Instantiate(prefabSlimeRei, GameObject.FindGameObjectWithTag("Player").transform.position + new Vector3(0, 10, 0), Quaternion.identity);
+            Seventh = true;
         }
 
 

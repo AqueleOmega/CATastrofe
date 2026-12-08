@@ -47,9 +47,16 @@ public class Inimigo01 : MonoBehaviour
            Instantiate(prefab_xp, transform.position, Quaternion.identity);
             
         }
-        else
+        else if (Variaveis.minutos == 1)
         {
             if (Random.Range(1, 3) == 1)
+            {
+                Instantiate(prefab_xp, transform.position, Quaternion.identity);
+            }
+        }
+        else if (Variaveis.minutos > 1)
+        {
+            if (Random.Range(1, 20) == 1)
             {
                 Instantiate(prefab_xp, transform.position, Quaternion.identity);
             }

@@ -2,6 +2,11 @@ using UnityEngine;
 
 public class tamanho_circulo : MonoBehaviour
 {
+
+
+    public xpControl XPControl;
+
+
     void Start()
     {
         transform.localScale = new Vector3(Variaveis.tamanho_coletor_xp, Variaveis.tamanho_coletor_xp, Variaveis.tamanho_coletor_xp);
@@ -11,8 +16,8 @@ public class tamanho_circulo : MonoBehaviour
     {
         if (col.gameObject.CompareTag("XP"))
         {
-            Debug.Log("awdsdwa");
-            col.gameObject.GetComponent<IrAtePlayer>().enabled = true;
+            Debug.Log("entrou");
+            XPControl.add_XP(col.gameObject);
         }
     }
     public static void Mudar_Alcance_XP(float tamanho)

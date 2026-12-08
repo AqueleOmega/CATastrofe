@@ -11,11 +11,10 @@ GameObject:
   - component: {fileID: 5149048029694097351}
   - component: {fileID: 8563247417994459652}
   - component: {fileID: 8571147164746874041}
-  - component: {fileID: 9150207038901391615}
   - component: {fileID: -8779180885185052327}
   m_Layer: 0
   m_Name: XP_03
-  m_TagString: XP3
+  m_TagString: XP
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -126,18 +125,6 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.49999997
---- !u!114 &9150207038901391615
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7853714708461346536}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f0e1a0ae0c36ed4f8b842d1f2709ee4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!50 &-8779180885185052327
 Rigidbody2D:
   serializedVersion: 5

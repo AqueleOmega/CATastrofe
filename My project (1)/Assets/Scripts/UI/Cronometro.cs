@@ -89,13 +89,13 @@ public class Cronometro : MonoBehaviour
 
 
 
-        // Ativa a roleta a cada x minutos
+        /* Ativa a roleta a cada x minutos
         if (Variaveis.minutos > 0 && Variaveis.minutos % 1 == 0 && !Roletainicia)
         {
             Roleta.SetActive(true);
             Roletainicia = true;
             Time.timeScale = 0f;
-        }
+        }*/
 
         if (Mathf.CeilToInt(Variaveis.segundos) % 60 == 0) 
         {

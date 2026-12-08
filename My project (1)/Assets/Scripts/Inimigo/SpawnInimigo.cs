@@ -13,8 +13,67 @@ public class Spawn : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        player_transform = GameObject.FindGameObjectWithTag("Player").transform;
-        StartCoroutine(spawn());
+        Variaveis.segundos = 50;
+        for (int i = 0; i < 1500; i++)
+        {
+
+
+            player_transform = GameObject.FindGameObjectWithTag("Player").transform;
+
+            float randomX = Random.Range(-100, 100);
+            float randomY = Random.Range(-100, 100);
+
+            Vector2 dist_norm = new Vector2(randomX, randomY).normalized * Random.Range(10, 30);
+
+            if (dist_norm == new Vector2(0, 0))
+            {
+                randomY = Random.Range(0, 10);
+                dist_norm = new Vector2(randomX, randomY).normalized;
+            }
+
+            Vector2 dist_true = new Vector2(player_transform.position.x, player_transform.position.y) + dist_norm;
+            GameObject Inimigo = Instantiate(inimigo01, dist_true, transform.rotation);
+        }
+        for (int i = 0; i < 1500; i++)
+        {
+
+
+            player_transform = GameObject.FindGameObjectWithTag("Player").transform;
+
+            float randomX = Random.Range(-100, 100);
+            float randomY = Random.Range(-100, 100);
+
+            Vector2 dist_norm = new Vector2(randomX, randomY).normalized * Random.Range(10, 30);
+
+            if (dist_norm == new Vector2(0, 0))
+            {
+                randomY = Random.Range(0, 10);
+                dist_norm = new Vector2(randomX, randomY).normalized;
+            }
+
+            Vector2 dist_true = new Vector2(player_transform.position.x, player_transform.position.y) + dist_norm;
+            GameObject Inimigo = Instantiate(inimigo02, dist_true, transform.rotation);
+        }
+        for (int i = 0; i < 1500; i++)
+        {
+
+
+            player_transform = GameObject.FindGameObjectWithTag("Player").transform;
+
+            float randomX = Random.Range(-100, 100);
+            float randomY = Random.Range(-100, 100);
+
+            Vector2 dist_norm = new Vector2(randomX, randomY).normalized * Random.Range(10, 30);
+
+            if (dist_norm == new Vector2(0, 0))
+            {
+                randomY = Random.Range(0, 10);
+                dist_norm = new Vector2(randomX, randomY).normalized;
+            }
+
+            Vector2 dist_true = new Vector2(player_transform.position.x, player_transform.position.y) + dist_norm;
+            GameObject Inimigo = Instantiate(inimigo03, dist_true, transform.rotation);
+        }
     }
 
     // Update is called once per frame

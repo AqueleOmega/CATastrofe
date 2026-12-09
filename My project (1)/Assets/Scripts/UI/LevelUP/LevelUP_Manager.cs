@@ -94,73 +94,73 @@ public class LevelUP_Manager : MonoBehaviour
     {
         if (Variaveis.Bala_Nivel == 1)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if (Variaveis.Bala_Nivel == 2)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.25f;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if(Variaveis.Bala_Nivel == 3)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if(Variaveis.Bala_Nivel == 4)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.25f;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if(Variaveis.Bala_Nivel == 5)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.Bala_Nivel += 1;
         }
 
         else  if (Variaveis.Bala_Nivel == 6)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.25f;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if(Variaveis.Bala_Nivel > 6 && Variaveis.Bala_Nivel < 10)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if (Variaveis.Bala_Nivel == 10)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.4f;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if (Variaveis.Bala_Nivel > 10 && Variaveis.Bala_Nivel < 15)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.Bala_Nivel += 1;
             Variaveis.velocidade_bala += 0.4f;
         }
 
         else if (Variaveis.Bala_Nivel == 15)
         {
-            Variaveis.dano_player += 4;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.25f;
             Variaveis.Bala_Nivel += 1;
         }
 
         else if (Variaveis.Bala_Nivel > 15)
         {
-            Variaveis.dano_player += 1;
+            Variaveis.dano_player += 8;
             Variaveis.cooldown_bala /= 1.2f;
             Variaveis.Bala_Nivel += 1;
             Variaveis.velocidade_bala += 0.2f;

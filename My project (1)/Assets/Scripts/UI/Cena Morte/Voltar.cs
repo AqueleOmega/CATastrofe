@@ -42,7 +42,7 @@ public class Voltar : MonoBehaviour
         Variaveis.BolaFogo_Nivel = 0;
 
         //variaveis UI
-        Variaveis.segundos = 0;
+        Variaveis.segundos = 1;
         Variaveis.minutos = 0;
         Variaveis.acel_tempo = 1;
 
@@ -61,13 +61,13 @@ public class Voltar : MonoBehaviour
         //variaveis inimigo2
         Variaveis.dano_inimigo2 = 10;
         Variaveis.xp_inimigo2 = 5;
-        Variaveis.vida_max_inimigo2 = 17;
+        Variaveis.vida_max_inimigo2 = 20;
         Variaveis.velocidade_inimigo2 = 2f;
 
         //variaveis inimigo3
         Variaveis.dano_inimigo3 = 17;
         Variaveis.xp_inimigo3 = 5;
-        Variaveis.vida_max_inimigo3 = 40;
+        Variaveis.vida_max_inimigo3 = 80;
         Variaveis.velocidade_inimigo3 = 2f;
 
         //variaveis XP

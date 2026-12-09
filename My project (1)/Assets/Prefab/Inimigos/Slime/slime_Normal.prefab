@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6568074812965056939}
   - component: {fileID: 5742182361165258192}
   - component: {fileID: 5252212544287104613}
+  - component: {fileID: 5588641225203690612}
   m_Layer: 0
   m_Name: slime_Normal
   m_TagString: Enemy
@@ -179,3 +180,25 @@ MonoBehaviour:
   prefab_dano: {fileID: 5205947676578360829, guid: 43bef6e3eda85dc498d77c1dff46ee0b, type: 3}
   prefab_xp: {fileID: 7853714708461346536, guid: e6a81492f73c5f64987ede1587059675, type: 3}
   lava_prefab: {fileID: 3670527987023790403, guid: 4c0412cc5a2ca8547b8d6dfdefe1308c, type: 3}
+--- !u!95 &5588641225203690612
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 333315817723881310}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0a0ee8782b7fb254186008590120ff15, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

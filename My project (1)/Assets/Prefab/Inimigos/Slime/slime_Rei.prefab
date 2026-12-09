@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 2363418624371887101}
   - component: {fileID: 318075427543213552}
   - component: {fileID: 4797433924910052976}
+  - component: {fileID: 3833694864251096815}
   m_Layer: 0
   m_Name: slime_Rei
   m_TagString: Enemy
@@ -79,7 +80,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 3
-  m_Sprite: {fileID: 8872949235775787831, guid: 7c5f2e0d0cd2281468f865e14180e397, type: 3}
+  m_Sprite: {fileID: 1643680121218058997, guid: da65ae289917d7c41ad12492319b3a2a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -151,17 +152,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.03}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.28, y: 1.28}
+    oldSize: {x: 0.57, y: 0.56}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.28, y: 1.28}
+  m_Size: {x: 0.52, y: 0.47}
   m_EdgeRadius: 0
 --- !u!114 &4797433924910052976
 MonoBehaviour:
@@ -180,3 +181,25 @@ MonoBehaviour:
   prefab_xp: {fileID: 7853714708461346536, guid: e6a81492f73c5f64987ede1587059675, type: 3}
   prefab_slime: {fileID: 333315817723881310, guid: 4cf33304cbf0d63498b3b17e2b35874e, type: 3}
   lava_prefab: {fileID: 3670527987023790403, guid: 4c0412cc5a2ca8547b8d6dfdefe1308c, type: 3}
+--- !u!95 &3833694864251096815
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6092073096348233398}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 6522f9acfce3a144cb080a1460c6da52, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

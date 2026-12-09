@@ -6,6 +6,8 @@ public class Spawn : MonoBehaviour
     public GameObject inimigo01;
     public GameObject inimigo02;
     public GameObject inimigo03;
+    public GameObject slime01;
+
 
     Transform player_transform;
     float distancia = Variaveis.distancia_inimigos;
@@ -69,10 +71,18 @@ public class Spawn : MonoBehaviour
                 }
                 else
                 {
-                    GameObject Inimigo = Instantiate(inimigo03, dist_true, transform.rotation);
+                    int x = Random.Range(1, 11); // sorteia um numero de 1 a 10
+                    if(x > 10)
+                    {
+                        GameObject Inimigo = Instantiate(slime01, dist_true, transform.rotation);
+                    }
+                    else
+                    {
+                        GameObject Inimigo = Instantiate(inimigo03, dist_true, transform.rotation);
+                    }
                 }
 
-                    Variaveis.inimigos_atuais += 1;
+                Variaveis.inimigos_atuais += 1;
             }
         
 

@@ -17,7 +17,7 @@ public class Dano_PopUp : MonoBehaviour
                 popup_danoTransform.transform.position = position;
                 Dano_PopUp dano_script = popup_danoTransform.GetComponent<Dano_PopUp>();
                 TextMeshPro textmesh = popup_danoTransform.GetComponent<TextMeshPro>();
-                dano_script.Setup(Damage, textmesh);
+                dano_script.Setup(Damage * 4, textmesh);
                 dano_script.StartCoroutine(dano_script.Animacao(popup_danoTransform));
             }
         }

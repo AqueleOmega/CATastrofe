@@ -53,22 +53,22 @@ public static class Variaveis
     //variaveis inimigo2
     public static float dano_inimigo2 = 10;
     public static float xp_inimigo2 = 5;
-    public static float vida_max_inimigo2 = 17;
+    public static float vida_max_inimigo2 = 20; //17
     public static float velocidade_inimigo2 = 2f;
 
     //variaveis inimigo3
     public static float dano_inimigo3 = 17;
     public static float xp_inimigo3 = 5;
-    public static float vida_max_inimigo3 = 40;
+    public static float vida_max_inimigo3 = 80; //40
     public static float velocidade_inimigo3 = 2f;
 
     //variaveis slime rei
-    public static float slimeReiVidaMaxima = 100000;
+    public static float slimeReiVidaMaxima = 1000000;
     public static float slimeReiDano = 50;
     public static float slimeReiVelocidade = 5f;
 
     //variaveis slime
-    public static float slimeVidaMaxima = 3000;
+    public static float slimeVidaMaxima = 300;
     public static float slimeDano = 20;
     public static float slimeVelocidade = 4f;
 

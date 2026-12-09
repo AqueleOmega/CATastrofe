@@ -148,6 +148,7 @@ public class LevelUP_Manager : MonoBehaviour
         {
             Variaveis.dano_player += 4;
             Variaveis.Bala_Nivel += 1;
+            Variaveis.velocidade_bala += 0.4f;
         }
 
         else if (Variaveis.Bala_Nivel == 15)
@@ -160,8 +161,9 @@ public class LevelUP_Manager : MonoBehaviour
         else if (Variaveis.Bala_Nivel > 15)
         {
             Variaveis.dano_player += 1;
-            Variaveis.cooldown_bala /= 1.25f;
+            Variaveis.cooldown_bala /= 1.2f;
             Variaveis.Bala_Nivel += 1;
+            Variaveis.velocidade_bala += 0.2f;
         }
 
         Fechar();

@@ -18,7 +18,7 @@ public class slime_normal : MonoBehaviour
     void Start()
     {
         player_transform = GameObject.FindGameObjectWithTag("Player").transform;
-        //animator = GetComponent<Animator>();
+        animator = GetComponent<Animator>();
         VidaAtual = VidaMaxima;
     }
 

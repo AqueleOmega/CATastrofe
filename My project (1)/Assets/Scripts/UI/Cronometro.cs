@@ -56,7 +56,7 @@ public class Cronometro : MonoBehaviour
             Second = true;
         }
 
-        if(Mathf.CeilToInt(Variaveis.segundos) == 90 && Third == false)
+        if(Mathf.CeilToInt(Variaveis.segundos) == 90 && Third == false) //90
         {
             Debug.Log("3");
             Variaveis.cooldowninimigos = 0.3f;
@@ -81,7 +81,7 @@ public class Cronometro : MonoBehaviour
             Fifth = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) == 240 && Sixth == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 240 && Sixth == false) //240
         {
             Debug.Log("5");
             Variaveis.cooldowninimigos = 0.02f;
@@ -91,7 +91,7 @@ public class Cronometro : MonoBehaviour
             Sixth = true;
         }
 
-        if (Mathf.CeilToInt(Variaveis.segundos) == 250 && Seventh == false)
+        if (Mathf.CeilToInt(Variaveis.segundos) == 250 && Seventh == false) //250
         {
             Debug.Log("6");
             Instantiate(prefabSlimeRei, GameObject.FindGameObjectWithTag("Player").transform.position + new Vector3(0, 10, 0), Quaternion.identity);
